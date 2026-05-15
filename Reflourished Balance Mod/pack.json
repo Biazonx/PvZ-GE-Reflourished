@@ -1,0 +1,11 @@
+{
+  "uuid": "af3e61e3-ec39-4147-afbf-88a0f8143123",
+  "name": "Reflourished Balance Mod",
+  "version": "1",
+  "priority": 100,
+  "description": "Mod that rebalances all of the plants to make them like in reflourished mod.",
+  "author": "Biazonx",
+  "formatVersion": 1,
+  "gameVersion": "0.8.2 with gp-next 1.2.3",
+  "gpNextVersion": ">=1.0.0"
+}
