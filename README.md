@@ -7,7 +7,7 @@ First you need PvZGE you can get it from https://pvzge.com/en/download/
 
 Download the mod and extract it.
 
-Go into Gardendless press f10 it should open a menu then look down at "Patch Files Directory" and click the blue button that says "Open folder".
+Go into Gardendless press f9 it should open a menu then look down at "Patch Files Directory" and click the blue button that says "Open folder".
 
 Add the extracted mod there.
 
