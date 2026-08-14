@@ -4,7 +4,49 @@
   "objects": [
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["zoybeanpod"],
+      "aliases": [
+        "inferno"
+      ],
+      "objdata": {
+        "Elements": [
+          {
+            "TYPE": "SUNCOST"
+          },
+          {
+            "TYPE": "RECHARGE"
+          },
+          {
+            "TYPE": "DAMAGE",
+            "VALUE": 40
+          },
+          {
+            "TYPE": "FAMILY"
+          }
+        ],
+        "Introduction": {
+          "en": "Infernos swirl up devastating fire tornados that sweep zombies back, burning and damaging them.",
+          "zh": "地狱火蕨卷起毁灭性的火焰龙卷风，将僵尸扫退并灼烧他们，造成持续伤害。"
+        },
+        "Special": [],
+        "Chat": {
+          "en": "Inferno doesn't feel like he gets enough credit. \"Of course I burn zombies,\" he fumes. \"That's a given. But what about how I sweep them down the lane through the sheer force of hot air? Where's my prize for that?\"",
+          "zh": "地狱火蕨觉得自己没得到足够的认可。“我当然能烧僵尸，那还用说。”他气呼呼地说，“但我用一股热浪把他们整排扫退的事迹呢？我这方面的功劳怎么没人提？”"
+        },
+        "BriefIntroduction": {
+          "en": "Burns and pushes zombies back",
+          "zh": "将僵尸扫退并灼烧"
+        },
+        "DisplayOffset": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    {
+      "objclass": "PlantAlmanacProperties",
+      "aliases": [
+        "zoybeanpod"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -45,7 +87,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["icebloom"],
+      "aliases": [
+        "icebloom"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -111,7 +155,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["goldbloom"],
+      "aliases": [
+        "goldbloom"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -165,7 +211,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["twinsunflower"],
+      "aliases": [
+        "twinsunflower"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -226,7 +274,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["sunshroom"],
+      "aliases": [
+        "sunshroom"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -274,7 +324,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["lilypad"],
+      "aliases": [
+        "lilypad"
+      ],
       "objdata": {
         "DisplayOffset": {
           "x": 0,
@@ -324,7 +376,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["shootingstarfruit"],
+      "aliases": [
+        "shootingstarfruit"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -376,7 +430,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["starfruit"],
+      "aliases": [
+        "starfruit"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -428,7 +484,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["pinkstarfruit"],
+      "aliases": [
+        "pinkstarfruit"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -493,7 +551,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["homingthistle"],
+      "aliases": [
+        "homingthistle"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -545,7 +605,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["xshot"],
+      "aliases": [
+        "xshot"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -597,7 +659,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["primalpeashooter"],
+      "aliases": [
+        "primalpeashooter"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -662,7 +726,140 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["asparagus"],
+      "aliases": [
+        "slingpea"
+      ],
+      "objdata": {
+        "Elements": [
+          {
+            "TYPE": "SUNCOST"
+          },
+          {
+            "TYPE": "RECHARGE"
+          },
+          {
+            "TYPE": "TOUGHNESS"
+          },
+          {
+            "TYPE": "DAMAGE",
+            "VALUE": 20
+          },
+          {
+            "TYPE": "RANGE",
+            "SORT": {
+              "en": "Full Board",
+              "zh": "全屏"
+            }
+          },
+          {
+            "TYPE": "FAMILY"
+          }
+        ],
+        "Introduction": {
+          "en": "Sling Peas fire 5 peas in a burst, targeting the zombies closest to your house each time.",
+          "zh": "豌豆迫击炮每次朝离房子最近的僵尸发射 5 颗豌豆。"
+        },
+        "Special": [],
+        "Chat": {
+          "en": "Sling Pea keeps a keen eye on the whole battle space. He's alert and attentive. \"If something slips through,\" he muses quietly, \"it would be my fault. And I just couldn't forgive myself if that happened.\"",
+          "zh": "豌豆迫击炮对整片战场保持着敏锐的观察，他时刻警觉而专注。“如果有漏网之鱼，”他低声沉吟，“那都是我的过错。若真发生那种情况，我绝不会原谅自己。”"
+        },
+        "BriefIntroduction": {
+          "en": "Fires 5 peas at whole board",
+          "zh": "向全场发射 5 颗豌豆"
+        },
+        "DisplayOffset": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    {
+      "objclass": "PlantAlmanacProperties",
+      "aliases": [
+        "darkmatterdragonfruit"
+      ],
+      "objdata": {
+        "Elements": [
+          {
+            "TYPE": "SUNCOST"
+          },
+          {
+            "TYPE": "RECHARGE"
+          },
+          {
+            "TYPE": "TOUGHNESS"
+          },
+          {
+            "TYPE": "DAMAGE",
+            "VALUE": 40
+          },
+          {
+            "TYPE": "RANGE",
+            "SORT": {
+              "en": "Straight",
+              "zh": "直线"
+            }
+          },
+          {
+            "TYPE": "FAMILY"
+          }
+        ],
+        "Introduction": {
+          "en": "Dark Matter Dragonfruits are shadow plants that damage zombies with dark energies. Make zombies heavier and slower when powered by other Shadow plants.",
+          "zh": "暗物质火龙果是一种暗影植物，用暗能量伤害僵尸。当其他暗影植物为其提供能量时，能使僵尸更沉重。"
+        },
+        "Special": [
+          {
+            "NAME": {
+              "en": "Special",
+              "zh": "特点"
+            },
+            "DESCRIPTION": {
+              "en": "zombies caught in the dark energy explosion will take higher damage than those who directly contact his projectiles",
+              "zh": "比起直接接触其子弹的僵尸，受到子弹暗能量爆炸波及的僵尸会受到更高的伤害"
+            }
+          },
+          {
+            "NAME": {
+              "en": "Special",
+              "zh": "特点"
+            },
+            "DESCRIPTION": {
+              "en": "when powered, the more healthy zombies are, the heavier they'll become",
+              "zh": "得到暗影能量时，僵尸越健全，沉重效果越显著"
+            }
+          },
+          {
+            "NAME": {
+              "en": "Special",
+              "zh": "特点"
+            },
+            "DESCRIPTION": {
+              "en": "heavy zombies' movements become slower and will be harder to knockback",
+              "zh": "沉重的僵尸行动会更缓慢，并且难以击退"
+            }
+          }
+        ],
+        "Chat": {
+          "en": "Dark Matter Dragonfruit's ancestors were hunted to the depths of space. Now their descendants are back for cold, fruity vengeance.",
+          "zh": "暗物质火龙果的祖先曾被猎杀至太空深处。如今，他们的后代带着冰冷的果实复仇归来了。"
+        },
+        "BriefIntroduction": {
+          "en": "Launches explosive dark energies",
+          "zh": "发射爆炸性暗能量"
+        },
+        "DisplayOffset": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    {
+      "objclass": "PlantAlmanacProperties",
+      "aliases": [
+        "asparagus"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -727,7 +924,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["threepeater"],
+      "aliases": [
+        "threepeater"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -792,7 +991,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["firepeashooter"],
+      "aliases": [
+        "firepeashooter"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -869,7 +1070,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["floawerPot"],
+      "aliases": [
+        "floawerPot"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -931,7 +1134,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["pvine"],
+      "aliases": [
+        "pvine"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -997,7 +1202,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["pumpkin"],
+      "aliases": [
+        "pumpkin"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -1045,7 +1252,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["gravebuster"],
+      "aliases": [
+        "gravebuster"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -1110,7 +1319,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["fumeshroom"],
+      "aliases": [
+        "fumeshroom"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -1162,7 +1373,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["scaredyshroom"],
+      "aliases": [
+        "scaredyshroom"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -1227,7 +1440,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["megagatling"],
+      "aliases": [
+        "megagatling"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -1316,7 +1531,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["repeater"],
+      "aliases": [
+        "repeater"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -1381,7 +1598,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["bonkchoy"],
+      "aliases": [
+        "bonkchoy"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -1446,7 +1665,70 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["iceburg"],
+      "aliases": [
+        "wasabiwhip"
+      ],
+      "objdata": {
+        "Elements": [
+          {
+            "TYPE": "SUNCOST"
+          },
+          {
+            "TYPE": "RECHARGE"
+          },
+          {
+            "TYPE": "TOUGHNESS"
+          },
+          {
+            "TYPE": "DAMAGE",
+            "VALUE": 40
+          },
+          {
+            "TYPE": "RANGE",
+            "SORT": {
+              "en": "Close",
+              "zh": "接近"
+            }
+          },
+          {
+            "TYPE": "FAMILY"
+          }
+        ],
+        "Introduction": {
+          "en": "Wasabi Whips lash out with their flaming whips, delivering whippings to zombies both in front and behind.",
+          "zh": "炙热山葵挥舞火焰长鞭，抽打前后的僵尸。"
+        },
+        "Special": [
+          {
+            "NAME": {
+              "en": "Special",
+              "zh": "特点"
+            },
+            "DESCRIPTION": {
+              "en": "resist cold and warms nearby plants",
+              "zh": "无视寒冷并温暖身边的植物"
+            }
+          }
+        ],
+        "Chat": {
+          "en": "\"The trick to proper whipping is all in the wrist,\" says Wasabi Whip. \"Well, not the wrist, exactly, since I don't have any. You have to, like... BE the wrist.\"",
+          "zh": "“正确甩鞭的诀窍全在手腕上，”炙热山葵说道。“呃，严格来说也不是手腕，因为我压根没有。你得……嗯……化身成为手腕本身。”"
+        },
+        "BriefIntroduction": {
+          "en": "Whips both ahead and behind",
+          "zh": "抽打身前和身后的敌人"
+        },
+        "DisplayOffset": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    {
+      "objclass": "PlantAlmanacProperties",
+      "aliases": [
+        "iceburg"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -1516,7 +1798,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["bloomerang"],
+      "aliases": [
+        "bloomerang"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -1568,7 +1852,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["bambooshoot"],
+      "aliases": [
+        "bambooshoot"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -1620,7 +1906,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["cabbagepult"],
+      "aliases": [
+        "cabbagepult"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -1680,7 +1968,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["bloominghearts"],
+      "aliases": [
+        "bloominghearts"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -1732,7 +2022,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["shrinkingviolet"],
+      "aliases": [
+        "shrinkingviolet"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -1814,7 +2106,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["solarsage"],
+      "aliases": [
+        "solarsage"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -1887,7 +2181,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["lychee"],
+      "aliases": [
+        "lychee"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -1948,7 +2244,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["atombomb"],
+      "aliases": [
+        "atombomb"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -2058,7 +2356,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["potatomine"],
+      "aliases": [
+        "potatomine"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -2147,7 +2447,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["peashooter"],
+      "aliases": [
+        "peashooter"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -2199,7 +2501,66 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["snappea"],
+      "aliases": [
+        "poisonpeashooter"
+      ],
+      "objdata": {
+        "Elements": [
+          {
+            "TYPE": "SUNCOST"
+          },
+          {
+            "TYPE": "RECHARGE"
+          },
+          {
+            "TYPE": "TOUGHNESS"
+          },
+          {
+            "TYPE": "DAMAGE",
+            "VALUE": 30
+          },
+          {
+            "TYPE": "RANGE",
+            "SORT": {
+              "en": "Straight",
+              "zh": "直线"
+            }
+          },
+          {
+            "TYPE": "SPECIAL",
+            "SORT": {
+              "en": "Poison",
+              "zh": "毒伤"
+            }
+          },
+          {
+            "TYPE": "FAMILY"
+          }
+        ],
+        "Introduction": {
+          "en": "Goo Peashooters shoot poison peas at zombies, poisoning them as well as slowing them down.",
+          "zh": "黏毒豌豆向僵尸发射毒性子弹，利用剧毒伤害僵尸，并使之减速。"
+        },
+        "Special": [],
+        "Chat": {
+          "en": "Goo Peashooter is a goopy shooter. See? See how that works? It's a play on words. Words are often playful, folks!",
+          "zh": "黏毒豌豆是黏弹的射手。懂了吗？明白其中的妙处了吗？这有个多音字。朋友们，语言往往就是这么有趣！"
+        },
+        "DisplayOffset": {
+          "x": 0,
+          "y": 0
+        },
+        "BriefIntroduction": {
+          "en": "Shoots sticky poison peas",
+          "zh": "发射黏性毒液豌豆子弹"
+        }
+      }
+    },
+    {
+      "objclass": "PlantAlmanacProperties",
+      "aliases": [
+        "snappea"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -2251,7 +2612,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["shadowpeashooter"],
+      "aliases": [
+        "shadowpeashooter"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -2328,7 +2691,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["seashooter"],
+      "aliases": [
+        "seashooter"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -2393,7 +2758,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["sunflower"],
+      "aliases": [
+        "sunflower"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -2441,7 +2808,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["shinevine"],
+      "aliases": [
+        "shinevine"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -2514,7 +2883,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["primalsunflower"],
+      "aliases": [
+        "primalsunflower"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -2562,7 +2933,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["wallnut"],
+      "aliases": [
+        "wallnut"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -2610,7 +2983,87 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["pineapple"],
+      "aliases": [
+        "mirrornut"
+      ],
+      "objdata": {
+        "Elements": [
+          {
+            "TYPE": "SUNCOST"
+          },
+          {
+            "TYPE": "RECHARGE"
+          },
+          {
+            "TYPE": "TOUGHNESS"
+          },
+          {
+            "TYPE": "DAMAGE",
+            "VALUE": 550
+          },
+          {
+            "TYPE": "RANGE",
+            "SORT": {
+              "en": "Straight",
+              "zh": "直线"
+            }
+          },
+          {
+            "TYPE": "PLANTFOOD",
+            "SORT": {
+              "en": "Reflecting shields for plants",
+              "zh": "为植物提供反射盾"
+            }
+          },
+          {
+            "TYPE": "FAMILY"
+          }
+        ],
+        "Introduction": {
+          "en": "Mirror-nuts collects energies from other nuts when they're damaged. Click to release the energies.",
+          "zh": "镜面坚果收集其他坚果受伤时释放的能量，点击以释放这些能量。"
+        },
+        "Special": [
+          {
+            "NAME": {
+              "en": "Usage",
+              "zh": "用途"
+            },
+            "DESCRIPTION": {
+              "en": "tap to shoot when charged",
+              "zh": "充能时点击发射"
+            }
+          },
+          {
+            "NAME": {
+              "en": "Special",
+              "zh": "特点"
+            },
+            "DESCRIPTION": {
+              "en": "when charged and defeated, deals damage to all enemies in the lane",
+              "zh": "充能并被打败后，对整行敌人造成伤害"
+            }
+          }
+        ],
+        "Chat": {
+          "en": "Mirror-nut dressed up as a mirrorball for a disco-themed party. He never looked back, because that'd get his view blocked by his own outfit.",
+          "zh": "镜面坚果穿着一套镜面球参加迪斯科主题派对，从不回头，因为回头会被自己的行头挡住视野。"
+        },
+        "BriefIntroduction": {
+          "en": "Tap on the nut to fire energies collected from damaged nuts",
+          "zh": "点击发射来自受伤坚果的能量"
+        },
+        "DisplayOffset": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    {
+      "objclass": "PlantAlmanacProperties",
+      "aliases": [
+        "pineapple"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -2671,7 +3124,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["murkadamia"],
+      "aliases": [
+        "murkadamia"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -2732,7 +3187,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["dragonbruit"],
+      "aliases": [
+        "dragonbruit"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -2789,7 +3246,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["moonflower"],
+      "aliases": [
+        "moonflower"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -2850,7 +3309,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["grimrose"],
+      "aliases": [
+        "grimrose"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -2912,7 +3373,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["nightshade"],
+      "aliases": [
+        "nightshade"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -2977,7 +3440,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["dusklobber"],
+      "aliases": [
+        "dusklobber"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -3050,7 +3515,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["snowpea"],
+      "aliases": [
+        "snowpea"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -3115,7 +3582,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["lightningreed"],
+      "aliases": [
+        "lightningreed"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -3175,7 +3644,59 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["anthurium"],
+      "aliases": [
+        "witchhazel"
+      ],
+      "objdata": {
+        "Elements": [
+          {
+            "TYPE": "SUNCOST"
+          },
+          {
+            "TYPE": "RECHARGE"
+          },
+          {
+            "TYPE": "TOUGHNESS"
+          },
+          {
+            "TYPE": "DAMAGE",
+            "VALUE": 10
+          },
+          {
+            "TYPE": "RANGE",
+            "SORT": {
+              "en": "3 Lanes",
+              "zh": "3 行"
+            }
+          },
+          {
+            "TYPE": "FAMILY"
+          }
+        ],
+        "Introduction": {
+          "en": "Witch Hazels use magical sorcery to transform zombies into Puff-shrooms.",
+          "zh": "女巫金缕梅用魔法能量把僵尸变成小喷菇。"
+        },
+        "Special": [],
+        "Chat": {
+          "en": "Witch Hazel paused, unsure how to proceed. Then all at once, she knew: Use magic, like, ALL THE TIME!",
+          "zh": "女巫金缕梅停在原地，不知道怎么继续。然而一瞬间，她悟出了：要用魔法，就像一直以来那样！"
+        },
+        "BriefIntroduction": {
+          "en": "Transforms zombies into Puff-shrooms",
+          "zh": "把僵尸变成小喷菇"
+        },
+        "DisplayOffset": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    {
+      "objclass": "PlantAlmanacProperties",
+      "aliases": [
+        "anthurium"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -3248,7 +3769,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["kernelpult"],
+      "aliases": [
+        "kernelpult"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -3333,7 +3856,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["snowdrop"],
+      "aliases": [
+        "snowdrop"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -3406,7 +3931,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["meteorflower"],
+      "aliases": [
+        "meteorflower"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -3471,7 +3998,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["springbean"],
+      "aliases": [
+        "springbean"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -3561,7 +4090,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["umbrellaleaf"],
+      "aliases": [
+        "umbrellaleaf"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -3642,7 +4173,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["melonpult"],
+      "aliases": [
+        "melonpult"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -3715,7 +4248,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["cantaloupe"],
+      "aliases": [
+        "cantaloupe"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -3800,7 +4335,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["wintermelon"],
+      "aliases": [
+        "wintermelon"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -3881,7 +4418,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["blover"],
+      "aliases": [
+        "blover"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -3951,7 +4490,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["spikeweed"],
+      "aliases": [
+        "spikeweed"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -4028,7 +4569,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["iceweed"],
+      "aliases": [
+        "iceweed"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -4105,7 +4648,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["spikerock"],
+      "aliases": [
+        "spikerock"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -4182,7 +4727,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["chomper"],
+      "aliases": [
+        "chomper"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -4243,7 +4790,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["glaciershroom"],
+      "aliases": [
+        "glaciershroom"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -4350,7 +4899,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["primalwallnut"],
+      "aliases": [
+        "primalwallnut"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -4411,7 +4962,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["buttercup"],
+      "aliases": [
+        "buttercup"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -4476,7 +5029,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["banana"],
+      "aliases": [
+        "banana"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -4565,7 +5120,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["bamboozle"],
+      "aliases": [
+        "bamboozle"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -4634,7 +5191,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["gumnut"],
+      "aliases": [
+        "gumnut"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -4699,7 +5258,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["aloe"],
+      "aliases": [
+        "aloe"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -4739,7 +5300,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["hollyknight"],
+      "aliases": [
+        "hollyknight"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -4808,7 +5371,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["missiletoe"],
+      "aliases": [
+        "missiletoe"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -4905,7 +5470,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["cherry_bomb"],
+      "aliases": [
+        "cherry_bomb"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -4967,7 +5534,67 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["noctarine"],
+      "aliases": [
+        "loquat"
+      ],
+      "objdata": {
+        "Elements": [
+          {
+            "TYPE": "SUNCOST"
+          },
+          {
+            "TYPE": "RECHARGE"
+          },
+          {
+            "TYPE": "DURATION",
+            "VALUE": 3.5
+          },
+          {
+            "TYPE": "AREA",
+            "SORT": {
+              "en": "3x3",
+              "zh": "3x3 范围"
+            }
+          },
+          {
+            "TYPE": "FAMILY"
+          }
+        ],
+        "Introduction": {
+          "en": "Loquanados rotate and drag zombies towards them in a medium range.",
+          "zh": "漩涡枇杷旋转并把范围内的僵尸向自己吸引。"
+        },
+        "Special": [
+          {
+            "NAME": {
+              "en": "Usage",
+              "zh": "用途"
+            },
+            "DESCRIPTION": {
+              "en": "single use, instant",
+              "zh": "一次性使用，立刻触发"
+            }
+          }
+        ],
+        "Chat": {
+          "en": "Loquanados, who dreams of becoming a ballet dancer, has a special talent to spin in place for countless rotations. \"I know I could be the greatest ballet dancer in the world, but no one wants to hire me. I just don't get it,\" she said dejectedly, and took a big scoop of ice-cream.",
+          "zh": "梦想成为芭蕾舞演员的漩涡枇杷有一项绝活：她可以在原地旋转很多圈。“我觉得我一定能成为这个世界上最伟大的芭蕾舞演员，但是没有人愿意聘请我，我不理解为什么会这样。”漩涡枇杷沮丧地说，顺便吞下了一大口冰激凌。"
+        },
+        "BriefIntroduction": {
+          "en": "Drags zombies towards her in a medium area",
+          "zh": "将范围内的僵尸向自己吸引"
+        },
+        "DisplayOffset": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    {
+      "objclass": "PlantAlmanacProperties",
+      "aliases": [
+        "noctarine"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -5053,7 +5680,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["reinforcemint"],
+      "aliases": [
+        "reinforcemint"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -5102,7 +5731,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["enlightenmint"],
+      "aliases": [
+        "enlightenmint"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -5151,7 +5782,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["wintermint"],
+      "aliases": [
+        "wintermint"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -5200,7 +5833,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["spearmint"],
+      "aliases": [
+        "spearmint"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -5249,7 +5884,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["armamint"],
+      "aliases": [
+        "armamint"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -5298,7 +5935,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["containmint"],
+      "aliases": [
+        "containmint"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -5347,7 +5986,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["filamint"],
+      "aliases": [
+        "filamint"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -5396,7 +6037,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["appeasemint"],
+      "aliases": [
+        "appeasemint"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -5445,7 +6088,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["bombardmint"],
+      "aliases": [
+        "bombardmint"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -5494,7 +6139,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["enforcemint"],
+      "aliases": [
+        "enforcemint"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -5543,7 +6190,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["concealmint"],
+      "aliases": [
+        "concealmint"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -5592,7 +6241,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["ailmint"],
+      "aliases": [
+        "ailmint"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -5641,7 +6292,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["enchantmint"],
+      "aliases": [
+        "enchantmint"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -5690,7 +6343,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["peppermint"],
+      "aliases": [
+        "peppermint"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -5739,7 +6394,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["doomshroom"],
+      "aliases": [
+        "doomshroom"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -5801,7 +6458,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["cranjelly"],
+      "aliases": [
+        "cranjelly"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -5859,7 +6518,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["dragonbabybruit"],
+      "aliases": [
+        "dragonbabybruit"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -5924,7 +6585,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["torchwood"],
+      "aliases": [
+        "torchwood"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -6026,7 +6689,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["jalapeno"],
+      "aliases": [
+        "jalapeno"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -6088,7 +6753,67 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["perfumeshroom"],
+      "aliases": [
+        "chillypepper"
+      ],
+      "objdata": {
+        "Elements": [
+          {
+            "TYPE": "SUNCOST"
+          },
+          {
+            "TYPE": "RECHARGE"
+          },
+          {
+            "TYPE": "DAMAGE",
+            "VALUE": 1200
+          },
+          {
+            "TYPE": "AREA",
+            "SORT": {
+              "en": "Lane",
+              "zh": "整行"
+            }
+          },
+          {
+            "TYPE": "FAMILY"
+          }
+        ],
+        "Introduction": {
+          "en": "Chilly Peppers freeze and damage an entire lane of zombies, chilling zombies in nearby lanes.",
+          "zh": "寒冰辣椒伤害并冻住整行的僵尸，并且使相邻的僵尸减速。"
+        },
+        "Special": [
+          {
+            "NAME": {
+              "en": "Usage",
+              "zh": "用途"
+            },
+            "DESCRIPTION": {
+              "en": "single use, instant",
+              "zh": "一次性使用，立刻触发"
+            }
+          }
+        ],
+        "Chat": {
+          "en": "\"Get up and freeze the day!! Chilly Pepper might look innocent and unassuming but deep down he's cold as ice. Compare him to Jalapeño and watch him EXPLODE!\"",
+          "zh": "“起来吧，冻住今天！寒冰辣椒外表看起来无辜又谦逊，但骨子里却冷若冰霜。拿他和火辣椒比比看，看他立马炸给你看！”"
+        },
+        "BriefIntroduction": {
+          "en": "Freezes and damages an entire lane of zombies",
+          "zh": "伤害并冻住一整行的僵尸"
+        },
+        "DisplayOffset": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    {
+      "objclass": "PlantAlmanacProperties",
+      "aliases": [
+        "perfumeshroom"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -6155,7 +6880,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["puffshroom"],
+      "aliases": [
+        "puffshroom"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -6228,7 +6955,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["gloomvine"],
+      "aliases": [
+        "gloomvine"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -6293,7 +7022,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["vamporcini"],
+      "aliases": [
+        "vamporcini"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -6354,7 +7085,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["primalpotatomine"],
+      "aliases": [
+        "primalpotatomine"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -6435,7 +7168,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["cactus"],
+      "aliases": [
+        "cactus"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -6508,7 +7243,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["powerlily"],
+      "aliases": [
+        "powerlily"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -6567,7 +7304,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["firegourd"],
+      "aliases": [
+        "firegourd"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -6644,7 +7383,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["coconutcannon"],
+      "aliases": [
+        "coconutcannon"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -6721,7 +7462,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["peapod"],
+      "aliases": [
+        "peapod"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -6786,7 +7529,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["snapdragon"],
+      "aliases": [
+        "snapdragon"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -6851,7 +7596,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["coldsnapdragon"],
+      "aliases": [
+        "coldsnapdragon"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -6924,7 +7671,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["gatling"],
+      "aliases": [
+        "gatling"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -6989,7 +7738,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["splitpea"],
+      "aliases": [
+        "splitpea"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -7054,7 +7805,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["chilibean"],
+      "aliases": [
+        "chilibean"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -7147,7 +7900,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["tallnut"],
+      "aliases": [
+        "tallnut"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -7208,7 +7963,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["hurrikale"],
+      "aliases": [
+        "hurrikale"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -7298,7 +8055,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["stallia"],
+      "aliases": [
+        "stallia"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -7384,7 +8143,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["electricpeashooter"],
+      "aliases": [
+        "electricpeashooter"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -7436,7 +8197,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["squash"],
+      "aliases": [
+        "squash"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -7494,7 +8257,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["gloomshroom"],
+      "aliases": [
+        "gloomshroom"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -7555,7 +8320,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["magnifyinggrass"],
+      "aliases": [
+        "magnifyinggrass"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -7612,7 +8379,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["celerystalker"],
+      "aliases": [
+        "celerystalker"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -7664,7 +8433,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["sapfling"],
+      "aliases": [
+        "sapfling"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -7737,7 +8508,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["parsnip"],
+      "aliases": [
+        "parsnip"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -7802,7 +8575,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["explodeonut"],
+      "aliases": [
+        "explodeonut"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -7862,7 +8637,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["grapeshot"],
+      "aliases": [
+        "grapeshot"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -7924,7 +8701,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["plantern"],
+      "aliases": [
+        "plantern"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -8009,7 +8788,66 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["peach"],
+      "aliases": [
+        "bulbkekengi"
+      ],
+      "objdata": {
+        "Elements": [
+          {
+            "TYPE": "SUNCOST"
+          },
+          {
+            "TYPE": "RECHARGE"
+          },
+          {
+            "TYPE": "TOUGHNESS"
+          },
+          {
+            "TYPE": "PLANTFOOD",
+            "SORT": {
+              "en": "Range Expanding",
+              "zh": "范围扩大"
+            }
+          },
+          {
+            "TYPE": "FAMILY"
+          }
+        ],
+        "Introduction": {
+          "en": "Bulbkekengus remove fogs in a medium range.",
+          "zh": "灯笼草驱散中等范围内的迷雾。"
+        },
+        "Special": [
+          {
+            "NAME": {
+              "en": "Special",
+              "zh": "特点"
+            },
+            "DESCRIPTION": {
+              "en": "removes fogs",
+              "zh": "驱散迷雾"
+            }
+          }
+        ],
+        "Chat": {
+          "en": "Bulbkekengi soon became inseparable friends with Torchwood and Snapdragon, dubbing themselves the \"Musketeers of Flame\". However, the Hawaiian-themed lounge seems hesitant to serve the trio—the owner doesn't want to see any more scorched tables.",
+          "zh": "灯笼草很快就与火炬树桩和火龙草成了形影不离的好朋友，他们自称为“火焰三剑客”。不过夏威夷风情酒廊似乎不太敢招待他们三个，老板可不愿意再看见烧焦的酒桌。"
+        },
+        "BriefIntroduction": {
+          "en": "Removes fogs in a medium range",
+          "zh": "驱散中等范围内的迷雾"
+        },
+        "DisplayOffset": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    {
+      "objclass": "PlantAlmanacProperties",
+      "aliases": [
+        "peach"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -8070,7 +8908,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["jackolantern"],
+      "aliases": [
+        "jackolantern"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -8131,7 +8971,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["pyrevine"],
+      "aliases": [
+        "pyrevine"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -8179,7 +9021,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["dandelion"],
+      "aliases": [
+        "dandelion"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -8256,7 +9100,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["chardguard"],
+      "aliases": [
+        "chardguard"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -8304,7 +9150,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["hypnoshroom"],
+      "aliases": [
+        "hypnoshroom"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -8377,7 +9225,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["electriccurrant"],
+      "aliases": [
+        "electriccurrant"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -8459,7 +9309,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["escaperoot"],
+      "aliases": [
+        "escaperoot"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -8528,7 +9380,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["imitater"],
+      "aliases": [
+        "imitater"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -8575,7 +9429,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["shadowshroom"],
+      "aliases": [
+        "shadowshroom"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -8653,7 +9509,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["magnetshroom"],
+      "aliases": [
+        "magnetshroom"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -8722,7 +9580,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["turnip"],
+      "aliases": [
+        "turnip"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -8783,7 +9643,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["empea"],
+      "aliases": [
+        "empea"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -8853,7 +9715,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["citron"],
+      "aliases": [
+        "citron"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -8902,7 +9766,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["laser_bean"],
+      "aliases": [
+        "laser_bean"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -8967,7 +9833,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["solartomato"],
+      "aliases": [
+        "solartomato"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -9037,7 +9905,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["powerplant_alpha"],
+      "aliases": [
+        "powerplant_alpha"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -9100,7 +9970,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["powerplant_beta"],
+      "aliases": [
+        "powerplant_beta"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -9163,7 +10035,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["powerplant_gamma"],
+      "aliases": [
+        "powerplant_gamma"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -9226,7 +10100,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["powerplant_delta"],
+      "aliases": [
+        "powerplant_delta"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -9289,7 +10165,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["powerplant_epsilon"],
+      "aliases": [
+        "powerplant_epsilon"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -9352,7 +10230,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["holonut"],
+      "aliases": [
+        "holonut"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -9413,7 +10293,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["powerplant"],
+      "aliases": [
+        "powerplant"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -9476,7 +10358,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["marigold"],
+      "aliases": [
+        "marigold"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -9537,7 +10421,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["marigold_red"],
+      "aliases": [
+        "marigold_red"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -9585,7 +10471,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["marigold_orange"],
+      "aliases": [
+        "marigold_orange"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -9633,7 +10521,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["marigold_yellow"],
+      "aliases": [
+        "marigold_yellow"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -9681,7 +10571,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["marigold_green"],
+      "aliases": [
+        "marigold_green"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -9729,7 +10621,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["marigold_blue"],
+      "aliases": [
+        "marigold_blue"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -9777,7 +10671,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["marigold_pink"],
+      "aliases": [
+        "marigold_pink"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -9825,7 +10721,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["marigold_purple"],
+      "aliases": [
+        "marigold_purple"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -9873,7 +10771,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["applemortar"],
+      "aliases": [
+        "applemortar"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -9933,7 +10833,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["redstinger"],
+      "aliases": [
+        "redstinger"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -9989,7 +10891,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["skyshooter"],
+      "aliases": [
+        "skyshooter"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -10054,7 +10958,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["sunbean"],
+      "aliases": [
+        "sunbean"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -10099,7 +11005,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["moonbean"],
+      "aliases": [
+        "moonbean"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -10144,7 +11052,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["peanut"],
+      "aliases": [
+        "peanut"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -10196,7 +11106,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["zombiepotion_speed"],
+      "aliases": [
+        "zombiepotion_speed"
+      ],
       "objdata": {
         "Elements": [],
         "Introduction": {
@@ -10220,7 +11132,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["zombiepotion_toughness"],
+      "aliases": [
+        "zombiepotion_toughness"
+      ],
       "objdata": {
         "Elements": [],
         "Introduction": {
@@ -10244,7 +11158,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["zombiepotion_invisibility"],
+      "aliases": [
+        "zombiepotion_invisibility"
+      ],
       "objdata": {
         "Elements": [],
         "Introduction": {
@@ -10268,7 +11184,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["tanglekelp"],
+      "aliases": [
+        "tanglekelp"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -10338,7 +11256,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["bowlingbulb"],
+      "aliases": [
+        "bowlingbulb"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -10403,7 +11323,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["guacodile"],
+      "aliases": [
+        "guacodile"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -10480,7 +11402,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["empty"],
+      "aliases": [
+        "empty"
+      ],
       "objdata": {
         "Elements": [],
         "Introduction": {
@@ -10504,7 +11428,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["tool_projectile_bowling_tallnut"],
+      "aliases": [
+        "tool_projectile_bowling_tallnut"
+      ],
       "objdata": {
         "Elements": [],
         "Introduction": {
@@ -10528,7 +11454,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["ghostpepper"],
+      "aliases": [
+        "ghostpepper"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -10580,7 +11508,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["sweetpotato"],
+      "aliases": [
+        "sweetpotato"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -10628,7 +11558,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["pepperpult"],
+      "aliases": [
+        "pepperpult"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -10705,7 +11637,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["hotdate"],
+      "aliases": [
+        "hotdate"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -10782,7 +11716,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["hotpotato"],
+      "aliases": [
+        "hotpotato"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -10852,7 +11788,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["stunion"],
+      "aliases": [
+        "stunion"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -10922,7 +11860,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["goldleaf"],
+      "aliases": [
+        "goldleaf"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -10969,7 +11909,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["akee"],
+      "aliases": [
+        "akee"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -11029,7 +11971,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["endurian"],
+      "aliases": [
+        "endurian"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -11077,7 +12021,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["toadstool"],
+      "aliases": [
+        "toadstool"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -11138,7 +12084,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["lavaguava"],
+      "aliases": [
+        "lavaguava"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -11224,7 +12172,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["phatbeet"],
+      "aliases": [
+        "phatbeet"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -11276,7 +12226,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["strawburst"],
+      "aliases": [
+        "strawburst"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -11349,7 +12301,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["thymewarp"],
+      "aliases": [
+        "thymewarp"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -11422,7 +12376,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["phatbeet_rhythm"],
+      "aliases": [
+        "phatbeet_rhythm"
+      ],
       "objdata": {
         "Elements": [],
         "Introduction": {
@@ -11446,7 +12402,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["seashroom"],
+      "aliases": [
+        "seashroom"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -11531,7 +12489,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["garlic"],
+      "aliases": [
+        "garlic"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -11587,7 +12547,70 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["caulipower"],
+      "aliases": [
+        "peacommando"
+      ],
+      "objdata": {
+        "Elements": [
+          {
+            "TYPE": "SUNCOST"
+          },
+          {
+            "TYPE": "RECHARGE"
+          },
+          {
+            "TYPE": "TOUGHNESS"
+          },
+          {
+            "TYPE": "DAMAGE",
+            "VALUE": 150
+          },
+          {
+            "TYPE": "RANGE",
+            "SORT": {
+              "en": "Full Board",
+              "zh": "全屏"
+            }
+          },
+          {
+            "TYPE": "FAMILY"
+          }
+        ],
+        "Introduction": {
+          "en": "Pea Commandoes deploy three flying pea soldiers to launch a heavy attack on the three leftmost zombies.",
+          "zh": "豌豆突击队派遣三只突击豌豆飞行小兵，向最靠左侧的三名僵尸发动突袭。"
+        },
+        "Special": [
+          {
+            "NAME": {
+              "en": "Special",
+              "zh": "特点"
+            },
+            "DESCRIPTION": {
+              "en": "hovers above ground or water",
+              "zh": "能飘浮于水面上"
+            }
+          }
+        ],
+        "Chat": {
+          "en": "were among those who failed the \"Air Raid\" elite selection. Rather than raiding zombie bases under the cover of night like the elites, they're better suited to guard duties at their own base!",
+          "zh": "豌豆突击队是“壮植凌云”精英选拔中落选的一批，比起那些趁夜突击僵尸基地的精英们，他们更适合在自己的基地做好守卫工作！"
+        },
+        "BriefIntroduction": {
+          "en": "Deploys flying pea soldiers to launch a heavy attack on the zombies",
+          "zh": "派遣飞行小兵，向僵尸发动突袭"
+        },
+        "DisplayOffset": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    {
+      "objclass": "PlantAlmanacProperties",
+      "aliases": [
+        "caulipower"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -11648,7 +12671,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["electricblueberry"],
+      "aliases": [
+        "electricblueberry"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -11696,7 +12721,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["sporeshroom"],
+      "aliases": [
+        "sporeshroom"
+      ],
       "objdata": {
         "Elements": [
           {
@@ -11748,7 +12775,9 @@
     },
     {
       "objclass": "PlantAlmanacProperties",
-      "aliases": ["intensivecarrot"],
+      "aliases": [
+        "intensivecarrot"
+      ],
       "objdata": {
         "Elements": [
           {

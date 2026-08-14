@@ -4,7 +4,9 @@
   "objects": [
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["abbot_fan_storm"],
+      "aliases": [
+        "abbot_fan_storm"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "MaxCarryingZombies": 1,
@@ -17,7 +19,53 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["atombomb"],
+      "aliases": [
+        "inferno_tornado"
+      ],
+      "objdata": {
+        "Damage": 40,
+        "DamageType": "fire",
+        "DamageToCarriedZombies": 40,
+        "DamageInterval": 0.13,
+        "DamageTimes": 12,
+        "MaxCarriedZombies": 1,
+        "MaxLanesToCross": 0,
+        "IgnoredBy3SectionStaff": true,
+        "MaxCarryingZombies": 1,
+        "CannotBeReversedByJester": true,
+        "Size": {
+          "w": 4,
+          "h": 170
+        }
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "inferno_tornado_pf"
+      ],
+      "objdata": {
+        "Damage": 80,
+        "DamageType": "fire",
+        "DamageToCarriedZombies": 80,
+        "DamageInterval": 0.13,
+        "DamageTimes": 32,
+        "MaxCarriedZombies": 6,
+        "MaxLanesToCross": 1,
+        "IgnoredBy3SectionStaff": true,
+        "MaxCarryingZombies": 1,
+        "CannotBeReversedByJester": true,
+        "Size": {
+          "w": 4,
+          "h": 170
+        }
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "atombomb"
+      ],
       "objdata": {
         "Damage": 0,
         "PlantTypeToSpawn": "atombomb_seedling",
@@ -29,7 +77,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["sky_battleplane_bullet"],
+      "aliases": [
+        "sky_battleplane_bullet"
+      ],
       "objdata": {
         "Damage": 30,
         "DamageToShip": 20,
@@ -41,7 +91,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["airraid_0"],
+      "aliases": [
+        "airraid_0"
+      ],
       "objdata": {
         "Damage": 10,
         "DamageToShip": 20,
@@ -53,7 +105,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["airraid_1"],
+      "aliases": [
+        "airraid_1"
+      ],
       "objdata": {
         "Damage": 20,
         "DamageToShip": 20,
@@ -65,8 +119,12 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["airraid_2"],
+      "aliases": [
+        "airraid_2"
+      ],
       "objdata": {
+        "PositiveCharge": 0,
+        "NegativeCharge": 0,
         "Damage": 30,
         "DamageToShip": 30,
         "Size": {
@@ -77,20 +135,71 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea"],
+      "aliases": [
+        "darkmatter"
+      ],
       "objdata": {
-        "Damage": 20,
-        "YellowIgnitedType": "pea_flame_yellow",
-        "BlueIgnitedType": "pea_flame_blue",
+        "IgnoredBy3SectionStaff": true,
+        "CannotBeReversedByJester": true,
+		"DamageType": "fire",
+		"SpeedMult": 1.8,
+        "Damage": 80,
+        "SplashDamage": [
+          {
+            "Damage": 20,
+            "Range": {
+              "w": 1,
+              "h": 3
+            }
+          }
+        ],
+		"ProjectileEmissions": [
+          {
+            "Type": "pea1_flame_blue_visual_only",
+            "Count": 1
+          }
+        ],
         "Size": {
-          "w": 16,
-          "h": 16
+          "w": 30,
+          "h": 30
         }
       }
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea1"],
+      "aliases": [
+        "darkmatter_shadow"
+      ],
+      "objdata": {
+        "IgnoredBy3SectionStaff": true,
+        "CannotBeReversedByJester": true,
+		"DamageType": "fire",
+        "Damage": 160,
+		"SpeedMult": 1.6,
+        "DarkMatterDuration": 0,
+        "ZombieSpeedStacked": {"SpeedMult": 1.3,"Duration": 2.5},
+        "SplashDamage": [
+          {
+            "DarkMatterDuration": 0,
+            "ZombieSpeedStacked": {"SpeedMult": 1.3,"Duration": 1},
+            "Damage": 40,
+            "Range": {
+              "w": 2,
+              "h": 1
+            }
+          }
+        ],
+        "Size": {
+          "w": 30,
+          "h": 30
+        }
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea1"
+      ],
       "objdata": {
         "Damage": 60,
         "SpeedMult": 1.5,
@@ -104,7 +213,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea2"],
+      "aliases": [
+        "pea2"
+      ],
       "objdata": {
         "Damage": 100,
         "SpeedMult": 2,
@@ -118,11 +229,215 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_flame_yellow"],
+      "aliases": [
+        "pea_flame_yellow"
+      ],
       "objdata": {
         "Damage": 20,
-        "YellowIgnitedType": "pea_flame_blue",
         "BlueIgnitedType": "pea_flame_blue",
+        "SuppressArmorImpactSound": true,
+        "SuppressZombieImpactSound": true,
+        "MeltsIceTile": true,
+        "DamageScale": 2,
+        "DamageType": "fire",
+        "Size": {
+          "w": 16,
+          "h": 16
+        },
+        "YellowIgnitedType": "pea_flame_blue",
+        "SplashDamage": [
+          {
+            "Damage": 10,
+            "Range": {
+              "w": 1,
+              "h": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea_flame_blue"
+      ],
+      "objdata": {
+        "Damage": 20,
+        "SuppressArmorImpactSound": true,
+        "SuppressZombieImpactSound": true,
+        "MeltsIceTile": true,
+        "DamageScale": 3,
+        "DamageType": "fire",
+        "Size": {
+          "w": 16,
+          "h": 16
+        },
+        "YellowIgnitedType": "pea_flame_blue",
+        "BlueIgnitedType": "pea_flame_blue"
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea1_flame_yellow"
+      ],
+      "objdata": {
+        "Damage": 60,
+        "SpeedMult": 1.5,
+        "BlueIgnitedType": "pea1_flame_blue",
+        "SuppressArmorImpactSound": true,
+        "SuppressZombieImpactSound": true,
+        "MeltsIceTile": true,
+        "DamageScale": 2,
+        "DamageType": "fire",
+        "Size": {
+          "w": 16,
+          "h": 16
+        },
+        "YellowIgnitedType": "pea1_flame_blue"
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea1_flame_blue"
+      ],
+      "objdata": {
+        "Damage": 60,
+        "SpeedMult": 1.5,
+        "SuppressArmorImpactSound": true,
+        "SuppressZombieImpactSound": true,
+        "MeltsIceTile": true,
+        "DamageScale": 3,
+        "DamageType": "fire",
+        "Size": {
+          "w": 16,
+          "h": 16
+        }
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea2_flame_yellow"
+      ],
+      "objdata": {
+        "Damage": 100,
+        "SpeedMult": 2,
+        "BlueIgnitedType": "pea2_flame_blue",
+        "SuppressArmorImpactSound": true,
+        "SuppressZombieImpactSound": true,
+        "MeltsIceTile": true,
+        "DamageScale": 2,
+        "DamageType": "fire",
+        "Size": {
+          "w": 16,
+          "h": 16
+        },
+        "YellowIgnitedType": "pea2_flame_blue"
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea2_flame_blue"
+      ],
+      "objdata": {
+        "Damage": 100,
+        "SpeedMult": 2,
+        "SuppressArmorImpactSound": true,
+        "SuppressZombieImpactSound": true,
+        "MeltsIceTile": true,
+        "DamageScale": 3,
+        "DamageType": "fire",
+        "Size": {
+          "w": 16,
+          "h": 16
+        }
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea_sling_0"
+      ],
+      "objdata": {
+        "Damage": 50,
+        "YellowIgnitedType": "pea_sling_0_flame_yellow",
+        "BlueIgnitedType": "pea_sling_0_flame_blue",
+        "SplashDamage": [
+          {
+            "Damage": 10,
+            "Range": {
+              "w": 1,
+              "h": 1
+            }
+          }
+        ],
+        "Size": {
+          "w": 16,
+          "h": 16
+        }
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea_sling_1"
+      ],
+      "objdata": {
+        "Damage": 60,
+        "SpeedMult": 1.5,
+        "YellowIgnitedType": "pea_sling_1_flame_yellow",
+        "BlueIgnitedType": "pea_sling_1_flame_blue",
+        "SplashDamage": [
+          {
+            "Damage": 30,
+            "Range": {
+              "w": 1,
+              "h": 1
+            }
+          }
+        ],
+        "Size": {
+          "w": 16,
+          "h": 16
+        }
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea_sling_2"
+      ],
+      "objdata": {
+        "Damage": 100,
+        "SpeedMult": 2,
+        "YellowIgnitedType": "pea_sling_2_flame_yellow",
+        "BlueIgnitedType": "pea_sling_2_flame_blue",
+        "SplashDamage": [
+          {
+            "Damage": 50,
+            "Range": {
+              "w": 1,
+              "h": 1
+            }
+          }
+        ],
+        "Size": {
+          "w": 16,
+          "h": 16
+        }
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea_sling_0_flame_yellow"
+      ],
+      "objdata": {
+        "Damage": 20,
+        "BlueIgnitedType": "pea_sling_0_flame_blue",
         "SuppressArmorImpactSound": true,
         "SuppressZombieImpactSound": true,
         "MeltsIceTile": true,
@@ -145,7 +460,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_flame_blue"],
+      "aliases": [
+        "pea_sling_0_flame_blue"
+      ],
       "objdata": {
         "Damage": 20,
         "SuppressArmorImpactSound": true,
@@ -153,27 +470,15 @@
         "MeltsIceTile": true,
         "DamageScale": 3,
         "DamageType": "fire",
-        "Size": {
-          "w": 16,
-          "h": 16
-        },
-        "YellowIgnitedType": "pea_flame_blue",
-        "BlueIgnitedType": "pea_flame_blue"
-      }
-    },
-    {
-      "objclass": "ProjectileProperties",
-      "aliases": ["pea1_flame_yellow"],
-      "objdata": {
-        "Damage": 60,
-        "SpeedMult": 1.5,
-        "YellowIgnitedType": "pea1_flame_blue",
-        "BlueIgnitedType": "pea1_flame_blue",
-        "SuppressArmorImpactSound": true,
-        "SuppressZombieImpactSound": true,
-        "MeltsIceTile": true,
-        "DamageScale": 2,
-        "DamageType": "fire",
+        "SplashDamage": [
+          {
+            "Damage": 10,
+            "Range": {
+              "w": 1,
+              "h": 1
+            }
+          }
+        ],
         "Size": {
           "w": 16,
           "h": 16
@@ -182,7 +487,38 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea1_flame_blue"],
+      "aliases": [
+        "pea_sling_1_flame_yellow"
+      ],
+      "objdata": {
+        "Damage": 60,
+        "SpeedMult": 1.5,
+        "BlueIgnitedType": "pea_sling_1_flame_blue",
+        "SuppressArmorImpactSound": true,
+        "SuppressZombieImpactSound": true,
+        "MeltsIceTile": true,
+        "DamageScale": 2,
+        "DamageType": "fire",
+        "SplashDamage": [
+          {
+            "Damage": 30,
+            "Range": {
+              "w": 1,
+              "h": 1
+            }
+          }
+        ],
+        "Size": {
+          "w": 16,
+          "h": 16
+        }
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea_sling_1_flame_blue"
+      ],
       "objdata": {
         "Damage": 60,
         "SpeedMult": 1.5,
@@ -191,6 +527,15 @@
         "MeltsIceTile": true,
         "DamageScale": 3,
         "DamageType": "fire",
+        "SplashDamage": [
+          {
+            "Damage": 30,
+            "Range": {
+              "w": 1,
+              "h": 1
+            }
+          }
+        ],
         "Size": {
           "w": 16,
           "h": 16
@@ -199,17 +544,27 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea2_flame_yellow"],
+      "aliases": [
+        "pea_sling_2_flame_yellow"
+      ],
       "objdata": {
         "Damage": 100,
         "SpeedMult": 2,
-        "YellowIgnitedType": "pea2_flame_blue",
-        "BlueIgnitedType": "pea2_flame_blue",
+        "BlueIgnitedType": "pea_sling_2_flame_blue",
         "SuppressArmorImpactSound": true,
         "SuppressZombieImpactSound": true,
         "MeltsIceTile": true,
         "DamageScale": 2,
         "DamageType": "fire",
+        "SplashDamage": [
+          {
+            "Damage": 50,
+            "Range": {
+              "w": 1,
+              "h": 1
+            }
+          }
+        ],
         "Size": {
           "w": 16,
           "h": 16
@@ -218,7 +573,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea2_flame_blue"],
+      "aliases": [
+        "pea_sling_2_flame_blue"
+      ],
       "objdata": {
         "Damage": 100,
         "SpeedMult": 2,
@@ -227,6 +584,15 @@
         "MeltsIceTile": true,
         "DamageScale": 3,
         "DamageType": "fire",
+        "SplashDamage": [
+          {
+            "Damage": 50,
+            "Range": {
+              "w": 1,
+              "h": 1
+            }
+          }
+        ],
         "Size": {
           "w": 16,
           "h": 16
@@ -235,7 +601,270 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_snap"],
+      "aliases": [
+        "pea_sling_0_pf"
+      ],
+      "objdata": {
+        "Damage": 50,
+        "StunDuration": 2,
+        "YellowIgnitedType": "pea_sling_0_pf_flame_yellow",
+        "BlueIgnitedType": "pea_sling_0_pf_flame_blue",
+        "SplashDamage": [
+          {
+            "StunDuration": 2,
+            "Damage": 20,
+            "Range": {
+              "w": 3,
+              "h": 1
+            }
+          }
+        ],
+        "Size": {
+          "w": 16,
+          "h": 16
+        }
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea_sling_1_pf"
+      ],
+      "objdata": {
+        "Damage": 120,
+        "StunDuration": 6,
+        "SpeedMult": 1.5,
+        "YellowIgnitedType": "pea_sling_1_pf_flame_yellow",
+        "BlueIgnitedType": "pea_sling_1_pf_flame_blue",
+        "SplashDamage": [
+          {
+            "StunDuration": 6,
+            "Damage": 60,
+            "Range": {
+              "w": 1,
+              "h": 1
+            }
+          }
+        ],
+        "Size": {
+          "w": 16,
+          "h": 16
+        }
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea_sling_2_pf"
+      ],
+      "objdata": {
+        "Damage": 200,
+        "SpeedMult": 2,
+        "StunDuration": 10,
+        "YellowIgnitedType": "pea_sling_2_pf_flame_yellow",
+        "BlueIgnitedType": "pea_sling_2_pf_flame_blue",
+        "SplashDamage": [
+          {
+            "StunDuration": 10,
+            "Damage": 100,
+            "Range": {
+              "w": 1,
+              "h": 1
+            }
+          }
+        ],
+        "Size": {
+          "w": 16,
+          "h": 16
+        }
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea_sling_0_pf_flame_yellow"
+      ],
+      "objdata": {
+        "Damage": 40,
+        "StunDuration": 2,
+        "BlueIgnitedType": "pea_sling_0_pf_flame_blue",
+        "SuppressArmorImpactSound": true,
+        "SuppressZombieImpactSound": true,
+        "MeltsIceTile": true,
+        "DamageScale": 2,
+        "DamageType": "fire",
+        "SplashDamage": [
+          {
+            "StunDuration": 2,
+            "Damage": 20,
+            "Range": {
+              "w": 1,
+              "h": 1
+            }
+          }
+        ],
+        "Size": {
+          "w": 16,
+          "h": 16
+        }
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea_sling_0_pf_flame_blue"
+      ],
+      "objdata": {
+        "Damage": 40,
+        "StunDuration": 2,
+        "SuppressArmorImpactSound": true,
+        "SuppressZombieImpactSound": true,
+        "MeltsIceTile": true,
+        "DamageScale": 3,
+        "DamageType": "fire",
+        "SplashDamage": [
+          {
+            "StunDuration": 2,
+            "Damage": 20,
+            "Range": {
+              "w": 1,
+              "h": 1
+            }
+          }
+        ],
+        "Size": {
+          "w": 16,
+          "h": 16
+        }
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea_sling_1_pf_flame_yellow"
+      ],
+      "objdata": {
+        "Damage": 120,
+        "SpeedMult": 1.5,
+        "StunDuration": 6,
+        "BlueIgnitedType": "pea_sling_1_pf_flame_blue",
+        "SuppressArmorImpactSound": true,
+        "SuppressZombieImpactSound": true,
+        "MeltsIceTile": true,
+        "DamageScale": 2,
+        "DamageType": "fire",
+        "SplashDamage": [
+          {
+            "StunDuration": 6,
+            "Damage": 60,
+            "Range": {
+              "w": 1,
+              "h": 1
+            }
+          }
+        ],
+        "Size": {
+          "w": 16,
+          "h": 16
+        }
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea_sling_1_pf_flame_blue"
+      ],
+      "objdata": {
+        "Damage": 120,
+        "StunDuration": 6,
+        "SpeedMult": 1.5,
+        "SuppressArmorImpactSound": true,
+        "SuppressZombieImpactSound": true,
+        "MeltsIceTile": true,
+        "DamageScale": 3,
+        "DamageType": "fire",
+        "SplashDamage": [
+          {
+            "StunDuration": 6,
+            "Damage": 60,
+            "Range": {
+              "w": 1,
+              "h": 1
+            }
+          }
+        ],
+        "Size": {
+          "w": 16,
+          "h": 16
+        }
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea_sling_2_pf_flame_yellow"
+      ],
+      "objdata": {
+        "Damage": 200,
+        "SpeedMult": 2,
+        "StunDuration": 10,
+        "BlueIgnitedType": "pea_sling_2_pf_flame_blue",
+        "SuppressArmorImpactSound": true,
+        "SuppressZombieImpactSound": true,
+        "MeltsIceTile": true,
+        "DamageScale": 2,
+        "DamageType": "fire",
+        "SplashDamage": [
+          {
+            "StunDuration": 10,
+            "Damage": 100,
+            "Range": {
+              "w": 1,
+              "h": 1
+            }
+          }
+        ],
+        "Size": {
+          "w": 16,
+          "h": 16
+        }
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea_sling_2_pf_flame_blue"
+      ],
+      "objdata": {
+        "Damage": 200,
+        "SpeedMult": 2,
+        "StunDuration": 10,
+        "SuppressArmorImpactSound": true,
+        "SuppressZombieImpactSound": true,
+        "MeltsIceTile": true,
+        "DamageScale": 3,
+        "DamageType": "fire",
+        "SplashDamage": [
+          {
+            "StunDuration": 10,
+            "Damage": 100,
+            "Range": {
+              "w": 1,
+              "h": 1
+            }
+          }
+        ],
+        "Size": {
+          "w": 16,
+          "h": 16
+        }
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea_snap"
+      ],
       "objdata": {
         "Damage": 40,
         "YellowIgnitedType": "pea_snap_flame_yellow",
@@ -248,7 +877,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea1_snap"],
+      "aliases": [
+        "pea1_snap"
+      ],
       "objdata": {
         "Damage": 120,
         "SpeedMult": 1.5,
@@ -262,7 +893,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea2_snap"],
+      "aliases": [
+        "pea2_snap"
+      ],
       "objdata": {
         "Damage": 200,
         "SpeedMult": 2,
@@ -276,10 +909,11 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_snap_flame_yellow"],
+      "aliases": [
+        "pea_snap_flame_yellow"
+      ],
       "objdata": {
         "Damage": 40,
-        "YellowIgnitedType": "pea_snap_flame_blue",
         "BlueIgnitedType": "pea_snap_flame_blue",
         "SuppressArmorImpactSound": true,
         "SuppressZombieImpactSound": true,
@@ -289,12 +923,15 @@
         "Size": {
           "w": 16,
           "h": 16
-        }
+        },
+        "YellowIgnitedType": "pea_snap_flame_blue"
       }
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_snap_flame_blue"],
+      "aliases": [
+        "pea_snap_flame_blue"
+      ],
       "objdata": {
         "Damage": 40,
         "SuppressArmorImpactSound": true,
@@ -310,11 +947,12 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea1_snap_flame_yellow"],
+      "aliases": [
+        "pea1_snap_flame_yellow"
+      ],
       "objdata": {
         "Damage": 120,
         "SpeedMult": 1.5,
-        "YellowIgnitedType": "pea1_snap_flame_blue",
         "BlueIgnitedType": "pea1_snap_flame_blue",
         "SuppressArmorImpactSound": true,
         "SuppressZombieImpactSound": true,
@@ -324,12 +962,15 @@
         "Size": {
           "w": 16,
           "h": 16
-        }
+        },
+        "YellowIgnitedType": "pea1_snap_flame_blue"
       }
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea1_snap_flame_blue"],
+      "aliases": [
+        "pea1_snap_flame_blue"
+      ],
       "objdata": {
         "Damage": 120,
         "SpeedMult": 1.5,
@@ -346,11 +987,12 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea2_snap_flame_yellow"],
+      "aliases": [
+        "pea2_snap_flame_yellow"
+      ],
       "objdata": {
         "Damage": 200,
         "SpeedMult": 2,
-        "YellowIgnitedType": "pea2_snap_flame_blue",
         "BlueIgnitedType": "pea2_snap_flame_blue",
         "SuppressArmorImpactSound": true,
         "SuppressZombieImpactSound": true,
@@ -360,12 +1002,15 @@
         "Size": {
           "w": 16,
           "h": 16
-        }
+        },
+        "YellowIgnitedType": "pea2_snap_flame_blue"
       }
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea2_snap_flame_blue"],
+      "aliases": [
+        "pea2_snap_flame_blue"
+      ],
       "objdata": {
         "Damage": 200,
         "SpeedMult": 2,
@@ -382,10 +1027,11 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["sea_pea_flame_yellow"],
+      "aliases": [
+        "sea_pea_flame_yellow"
+      ],
       "objdata": {
         "Damage": 30,
-        "YellowIgnitedType": "sea_pea_flame_blue",
         "BlueIgnitedType": "sea_pea_flame_blue",
         "SuppressArmorImpactSound": true,
         "SuppressZombieImpactSound": true,
@@ -404,12 +1050,15 @@
               "h": 1
             }
           }
-        ]
+        ],
+        "YellowIgnitedType": "sea_pea_flame_blue"
       }
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["sea_pea_flame_blue"],
+      "aliases": [
+        "sea_pea_flame_blue"
+      ],
       "objdata": {
         "Damage": 30,
         "SuppressArmorImpactSound": true,
@@ -434,11 +1083,12 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["sea_pea1_flame_yellow"],
+      "aliases": [
+        "sea_pea1_flame_yellow"
+      ],
       "objdata": {
         "Damage": 90,
         "SpeedMult": 1.5,
-        "YellowIgnitedType": "sea_pea1_flame_blue",
         "BlueIgnitedType": "sea_pea1_flame_blue",
         "SuppressArmorImpactSound": true,
         "SuppressZombieImpactSound": true,
@@ -457,12 +1107,15 @@
               "h": 1
             }
           }
-        ]
+        ],
+        "YellowIgnitedType": "sea_pea1_flame_blue"
       }
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["sea_pea1_flame_blue"],
+      "aliases": [
+        "sea_pea1_flame_blue"
+      ],
       "objdata": {
         "Damage": 90,
         "SpeedMult": 1.5,
@@ -488,11 +1141,12 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["sea_pea2_flame_yellow"],
+      "aliases": [
+        "sea_pea2_flame_yellow"
+      ],
       "objdata": {
         "Damage": 150,
         "SpeedMult": 2,
-        "YellowIgnitedType": "sea_pea2_flame_blue",
         "BlueIgnitedType": "sea_pea2_flame_blue",
         "SuppressArmorImpactSound": true,
         "SuppressZombieImpactSound": true,
@@ -511,12 +1165,15 @@
               "h": 1
             }
           }
-        ]
+        ],
+        "YellowIgnitedType": "sea_pea2_flame_blue"
       }
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["sea_pea2_flame_blue"],
+      "aliases": [
+        "sea_pea2_flame_blue"
+      ],
       "objdata": {
         "Damage": 150,
         "SpeedMult": 2,
@@ -542,7 +1199,178 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_mega_mint"],
+      "aliases": [
+        "pea_commando_flame_yellow"
+      ],
+      "objdata": {
+        "Damage": 150,
+        "BlueIgnitedType": "pea_commando_flame_blue",
+        "SuppressArmorImpactSound": true,
+        "SuppressZombieImpactSound": true,
+        "MeltsIceTile": true,
+        "DamageScale": 2,
+        "DamageType": "fire",
+        "Size": {
+          "w": 20,
+          "h": 20
+        },
+        "SplashDamage": [
+          {
+            "Damage": 75,
+            "Range": {
+              "w": 1,
+              "h": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea_commando_flame_blue"
+      ],
+      "objdata": {
+        "Damage": 150,
+        "SuppressArmorImpactSound": true,
+        "SuppressZombieImpactSound": true,
+        "MeltsIceTile": true,
+        "DamageScale": 3,
+        "DamageType": "fire",
+        "Size": {
+          "w": 20,
+          "h": 20
+        },
+        "SplashDamage": [
+          {
+            "Damage": 75,
+            "Range": {
+              "w": 1,
+              "h": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea_commando1_flame_yellow"
+      ],
+      "objdata": {
+        "Damage": 450,
+        "SpeedMult": 1.5,
+        "BlueIgnitedType": "pea_commando1_flame_blue",
+        "SuppressArmorImpactSound": true,
+        "SuppressZombieImpactSound": true,
+        "MeltsIceTile": true,
+        "DamageScale": 2,
+        "DamageType": "fire",
+        "Size": {
+          "w": 20,
+          "h": 20
+        },
+        "SplashDamage": [
+          {
+            "Damage": 225,
+            "Range": {
+              "w": 1,
+              "h": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea_commando1_flame_blue"
+      ],
+      "objdata": {
+        "Damage": 450,
+        "SpeedMult": 1.5,
+        "SuppressArmorImpactSound": true,
+        "SuppressZombieImpactSound": true,
+        "MeltsIceTile": true,
+        "DamageScale": 3,
+        "DamageType": "fire",
+        "Size": {
+          "w": 20,
+          "h": 20
+        },
+        "SplashDamage": [
+          {
+            "Damage": 225,
+            "Range": {
+              "w": 1,
+              "h": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea_commando2_flame_yellow"
+      ],
+      "objdata": {
+        "Damage": 750,
+        "SpeedMult": 2,
+        "BlueIgnitedType": "pea_commando2_flame_blue",
+        "SuppressArmorImpactSound": true,
+        "SuppressZombieImpactSound": true,
+        "MeltsIceTile": true,
+        "DamageScale": 2,
+        "DamageType": "fire",
+        "Size": {
+          "w": 20,
+          "h": 20
+        },
+        "SplashDamage": [
+          {
+            "Damage": 375,
+            "Range": {
+              "w": 1,
+              "h": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea_commando2_flame_blue"
+      ],
+      "objdata": {
+        "Damage": 750,
+        "SpeedMult": 2,
+        "SuppressArmorImpactSound": true,
+        "SuppressZombieImpactSound": true,
+        "MeltsIceTile": true,
+        "DamageScale": 3,
+        "DamageType": "fire",
+        "Size": {
+          "w": 20,
+          "h": 20
+        },
+        "SplashDamage": [
+          {
+            "Damage": 375,
+            "Range": {
+              "w": 1,
+              "h": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea_mega_mint"
+      ],
       "objdata": {
         "Damage": 1800,
         "YellowIgnitedType": "pea_mega_mint_flame_yellow",
@@ -561,11 +1389,12 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_mega_mint_flame_yellow"],
+      "aliases": [
+        "pea_mega_mint_flame_yellow"
+      ],
       "objdata": {
         "Damage": 1800,
         "DamageScale": 2,
-        "YellowIgnitedType": "pea_mega_mint_flame_blue",
         "BlueIgnitedType": "pea_mega_mint_flame_blue",
         "DamageType": "fire",
         "ProjectileEmissions": [
@@ -577,12 +1406,15 @@
         "Size": {
           "w": 20,
           "h": 20
-        }
+        },
+        "YellowIgnitedType": "pea_mega_mint_flame_blue"
       }
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_mega_mint_flame_blue"],
+      "aliases": [
+        "pea_mega_mint_flame_blue"
+      ],
       "objdata": {
         "DamageScale": 3,
         "Damage": 1800,
@@ -601,7 +1433,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_mega"],
+      "aliases": [
+        "pea_mega"
+      ],
       "objdata": {
         "Damage": 400,
         "YellowIgnitedType": "pea_mega_flame_yellow",
@@ -614,22 +1448,26 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_mega_flame_yellow"],
+      "aliases": [
+        "pea_mega_flame_yellow"
+      ],
       "objdata": {
         "Damage": 400,
-        "YellowIgnitedType": "pea_mega_flame_blue",
         "BlueIgnitedType": "pea_mega_flame_blue",
         "DamageScale": 2,
         "DamageType": "fire",
         "Size": {
           "w": 20,
           "h": 20
-        }
+        },
+        "YellowIgnitedType": "pea_mega_flame_blue"
       }
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_mega_flame_blue"],
+      "aliases": [
+        "pea_mega_flame_blue"
+      ],
       "objdata": {
         "Damage": 400,
         "DamageScale": 3,
@@ -642,7 +1480,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["iceweed_saw"],
+      "aliases": [
+        "iceweed_saw"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "DPS": 200,
@@ -658,7 +1498,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["spearmint_saw"],
+      "aliases": [
+        "spearmint_saw"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "DPS": 900,
@@ -671,7 +1513,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_snow"],
+      "aliases": [
+        "pea_snow"
+      ],
       "objdata": {
         "Damage": 20,
         "YellowIgnitedType": "pea",
@@ -686,7 +1530,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_snow1"],
+      "aliases": [
+        "pea_snow1"
+      ],
       "objdata": {
         "Damage": 60,
         "SpeedMult": 1.5,
@@ -702,7 +1548,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_snow2"],
+      "aliases": [
+        "pea_snow2"
+      ],
       "objdata": {
         "Damage": 100,
         "SpeedMult": 2,
@@ -718,7 +1566,93 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["cabbage"],
+      "aliases": [
+        "pea_goo"
+      ],
+      "objdata": {
+        "Damage": 15,
+        "Size": {
+          "w": 16,
+          "h": 16
+        },
+        "PoisonStacked": {
+          "DPS": 15,
+          "Duration": 5
+        },
+        "ZombieSpeedStacked": {
+          "SpeedMult": 0.95,
+          "Duration": 5
+        }
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea_goo1"
+      ],
+      "objdata": {
+        "Damage": 45,
+        "SpeedMult": 1.5,
+        "Size": {
+          "w": 16,
+          "h": 16
+        },
+        "PoisonStacked": {
+          "DPS": 45,
+          "Duration": 5
+        },
+        "ZombieSpeedStacked": {
+          "SpeedMult": 0.9,
+          "Duration": 5
+        }
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea_goo2"
+      ],
+      "objdata": {
+        "Damage": 75,
+        "SpeedMult": 2,
+        "Size": {
+          "w": 16,
+          "h": 16
+        },
+        "PoisonStacked": {
+          "DPS": 75,
+          "Duration": 5
+        },
+        "ZombieSpeedStacked": {
+          "SpeedMult": 0.85,
+          "Duration": 5
+        }
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea_goo_pf"
+      ],
+      "objdata": {
+        "Damage": 200,
+        "TileLiquidType": "goo",
+        "LeapBackDistance": 2,
+        "Size": {
+          "w": 160,
+          "h": 160
+        },
+        "Poison": {
+          "DPS": 50,
+          "Duration": 5
+        }
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "cabbage"
+      ],
       "objdata": {
         "Damage": 40,
         "Size": {
@@ -729,7 +1663,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["cabbage1"],
+      "aliases": [
+        "cabbage1"
+      ],
       "objdata": {
         "Damage": 80,
         "Size": {
@@ -740,7 +1676,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["cabbage2"],
+      "aliases": [
+        "cabbage2"
+      ],
       "objdata": {
         "Damage": 120,
         "Size": {
@@ -751,7 +1689,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["cabbage_pf"],
+      "aliases": [
+        "cabbage_pf"
+      ],
       "objdata": {
         "Damage": 300,
         "Size": {
@@ -762,7 +1702,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["caulipower"],
+      "aliases": [
+        "caulipower"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "IgnoreTombstones": true,
@@ -777,7 +1719,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["boomerang"],
+      "aliases": [
+        "boomerang"
+      ],
       "objdata": {
         "Damage": 25,
         "Size": {
@@ -788,7 +1732,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["boomerang1"],
+      "aliases": [
+        "boomerang1"
+      ],
       "objdata": {
         "SpeedMult": 1.5,
         "Damage": 60,
@@ -800,7 +1746,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["boomerang2"],
+      "aliases": [
+        "boomerang2"
+      ],
       "objdata": {
         "SpeedMult": 2,
         "Damage": 100,
@@ -812,7 +1760,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["snowdrop"],
+      "aliases": [
+        "snowdrop"
+      ],
       "objdata": {
         "Damage": 30,
         "ChillDuration": 10,
@@ -834,7 +1784,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["icebloom"],
+      "aliases": [
+        "icebloom"
+      ],
       "objdata": {
         "Damage": 5,
         "IcebloomBlock": true,
@@ -848,7 +1800,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["snowdrop_freeze"],
+      "aliases": [
+        "snowdrop_freeze"
+      ],
       "objdata": {
         "Damage": 25,
         "ChillDuration": 10,
@@ -873,7 +1827,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["corn"],
+      "aliases": [
+        "corn"
+      ],
       "objdata": {
         "Damage": 20,
         "SuppressArmorImpactSound": true,
@@ -886,7 +1842,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["corn1"],
+      "aliases": [
+        "corn1"
+      ],
       "objdata": {
         "Damage": 40,
         "SuppressArmorImpactSound": true,
@@ -899,7 +1857,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["corn2"],
+      "aliases": [
+        "corn2"
+      ],
       "objdata": {
         "Damage": 60,
         "SuppressArmorImpactSound": true,
@@ -912,7 +1872,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["butter"],
+      "aliases": [
+        "butter"
+      ],
       "objdata": {
         "Damage": 40,
         "ButterDuration": 8,
@@ -924,7 +1886,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["butter1"],
+      "aliases": [
+        "butter1"
+      ],
       "objdata": {
         "Damage": 120,
         "ButterDuration": 8,
@@ -936,7 +1900,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["butter2"],
+      "aliases": [
+        "butter2"
+      ],
       "objdata": {
         "Damage": 200,
         "ButterDuration": 8,
@@ -948,7 +1914,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["buttercup_butter"],
+      "aliases": [
+        "buttercup_butter"
+      ],
       "objdata": {
         "Damage": 40,
         "ButterDuration": 6,
@@ -964,7 +1932,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["coconut"],
+      "aliases": [
+        "coconut"
+      ],
       "objdata": {
         "Damage": 900,
         "ShakesScreenOnImpact": true,
@@ -985,7 +1955,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["coconut_mint"],
+      "aliases": [
+        "coconut_mint"
+      ],
       "objdata": {
         "Damage": 2700,
         "ShakesScreenOnImpact": true,
@@ -1006,7 +1978,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["coconut_pf"],
+      "aliases": [
+        "coconut_pf"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "Damage": 1800,
@@ -1029,7 +2003,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["melon"],
+      "aliases": [
+        "melon"
+      ],
       "objdata": {
         "Damage": 85,
         "SplashDamage": [
@@ -1049,7 +2025,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["melon1"],
+      "aliases": [
+        "melon1"
+      ],
       "objdata": {
         "Damage": 165,
         "SplashDamage": [
@@ -1069,7 +2047,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["melon2"],
+      "aliases": [
+        "melon2"
+      ],
       "objdata": {
         "Damage": 245,
         "SplashDamage": [
@@ -1089,7 +2069,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["melon_pf"],
+      "aliases": [
+        "melon_pf"
+      ],
       "objdata": {
         "Damage": 200,
         "ShakesScreenOnImpact": true,
@@ -1110,7 +2092,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["cantaloupe"],
+      "aliases": [
+        "cantaloupe"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "Damage": 100,
@@ -1131,7 +2115,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["cantaloupe1"],
+      "aliases": [
+        "cantaloupe1"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "Damage": 200,
@@ -1152,7 +2138,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["cantaloupe2"],
+      "aliases": [
+        "cantaloupe2"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "Damage": 300,
@@ -1173,7 +2161,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["cantaloupe_pf"],
+      "aliases": [
+        "cantaloupe_pf"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "Damage": 400,
@@ -1195,7 +2185,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["winter_melon"],
+      "aliases": [
+        "winter_melon"
+      ],
       "objdata": {
         "Damage": 85,
         "ChillDuration": 2.5,
@@ -1218,7 +2210,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["winter_melon1"],
+      "aliases": [
+        "winter_melon1"
+      ],
       "objdata": {
         "Damage": 165,
         "ChillDuration": 2.5,
@@ -1241,7 +2235,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["winter_melon2"],
+      "aliases": [
+        "winter_melon2"
+      ],
       "objdata": {
         "Damage": 145,
         "ChillDuration": 2.5,
@@ -1264,7 +2260,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["winter_melon_pf"],
+      "aliases": [
+        "winter_melon_pf"
+      ],
       "objdata": {
         "Damage": 200,
         "ChillDuration": 2.5,
@@ -1288,7 +2286,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["electricpea"],
+      "aliases": [
+        "electricpea"
+      ],
       "objdata": {
         "ElectricInterval": 0.5,
         "ElectricDamage": 10,
@@ -1304,7 +2304,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["electricpea_mint"],
+      "aliases": [
+        "electricpea_mint"
+      ],
       "objdata": {
         "ElectricInterval": 0.5,
         "ElectricDamage": 100,
@@ -1320,7 +2322,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["electricpea_pf"],
+      "aliases": [
+        "electricpea_pf"
+      ],
       "objdata": {
         "Damage": 200,
         "ChildCount": 6,
@@ -1335,7 +2339,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["electricpea_small"],
+      "aliases": [
+        "electricpea_small"
+      ],
       "objdata": {
         "Damage": 20,
         "DamageType": "electricity",
@@ -1348,7 +2354,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["citron"],
+      "aliases": [
+        "citron"
+      ],
       "objdata": {
         "Damage": 800,
         "SplashDamage": [
@@ -1368,7 +2376,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["citron1"],
+      "aliases": [
+        "citron1"
+      ],
       "objdata": {
         "Damage": 2400,
         "SplashDamage": [
@@ -1388,7 +2398,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["citron2"],
+      "aliases": [
+        "citron2"
+      ],
       "objdata": {
         "Damage": 4000,
         "SplashDamage": [
@@ -1408,7 +2420,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["citron_pf"],
+      "aliases": [
+        "citron_pf"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "Damage": 2500,
@@ -1431,7 +2445,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["citron_pf_mint"],
+      "aliases": [
+        "citron_pf_mint"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "Damage": 8000,
@@ -1454,7 +2470,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["magnifying_grass"],
+      "aliases": [
+        "magnifying_grass"
+      ],
       "objdata": {
         "Damage": 600,
         "CannotBeReversedByJester": true,
@@ -1466,7 +2484,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["magnifying_grass1"],
+      "aliases": [
+        "magnifying_grass1"
+      ],
       "objdata": {
         "SpeedMult": 1.5,
         "Damage": 1100,
@@ -1479,7 +2499,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["magnifying_grass2"],
+      "aliases": [
+        "magnifying_grass2"
+      ],
       "objdata": {
         "SpeedMult": 2,
         "Damage": 1650,
@@ -1492,7 +2514,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["star"],
+      "aliases": [
+        "star"
+      ],
       "objdata": {
         "Damage": 20,
         "Size": {
@@ -1503,7 +2527,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["star1"],
+      "aliases": [
+        "star1"
+      ],
       "objdata": {
         "Damage": 40,
         "Size": {
@@ -1514,7 +2540,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["star2"],
+      "aliases": [
+        "star2"
+      ],
       "objdata": {
         "Damage": 60,
         "Size": {
@@ -1525,7 +2553,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pinkstar"],
+      "aliases": [
+        "pinkstar"
+      ],
       "objdata": {
         "Damage": 30,
         "Size": {
@@ -1536,7 +2566,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pinkstar1"],
+      "aliases": [
+        "pinkstar1"
+      ],
       "objdata": {
         "Damage": 50,
         "Size": {
@@ -1547,7 +2579,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pinkstar2"],
+      "aliases": [
+        "pinkstar2"
+      ],
       "objdata": {
         "Damage": 70,
         "Size": {
@@ -1558,7 +2592,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["star_pf"],
+      "aliases": [
+        "star_pf"
+      ],
       "objdata": {
         "Damage": 200,
         "Size": {
@@ -1569,7 +2605,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pinkstar_pf"],
+      "aliases": [
+        "pinkstar_pf"
+      ],
       "objdata": {
         "Damage": 200,
         "Size": {
@@ -1580,9 +2618,16 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["apple"],
+      "aliases": [
+        "apple"
+      ],
       "objdata": {
         "Damage": 65,
+        "StunDuration": 0.75,
+        "Size": {
+          "w": 16,
+          "h": 16
+        },
         "SplashDamage": [
           {
             "Damage": 20,
@@ -1591,18 +2636,21 @@
               "h": 1
             }
           }
-        ],
-        "Size": {
-          "w": 16,
-          "h": 16
-        }
+        ]
       }
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["apple1"],
+      "aliases": [
+        "apple1"
+      ],
       "objdata": {
         "Damage": 130,
+        "StunDuration": 1.5,
+        "Size": {
+          "w": 16,
+          "h": 16
+        },
         "SplashDamage": [
           {
             "Damage": 20,
@@ -1611,18 +2659,21 @@
               "h": 1
             }
           }
-        ],
-        "Size": {
-          "w": 16,
-          "h": 16
-        }
+        ]
       }
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["apple2"],
+      "aliases": [
+        "apple2"
+      ],
       "objdata": {
         "Damage": 195,
+        "StunDuration": 2.25,
+        "Size": {
+          "w": 16,
+          "h": 16
+        },
         "SplashDamage": [
           {
             "Damage": 20,
@@ -1631,18 +2682,17 @@
               "h": 1
             }
           }
-        ],
-        "Size": {
-          "w": 16,
-          "h": 16
-        }
+        ]
       }
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["apple_pf"],
+      "aliases": [
+        "apple_pf"
+      ],
       "objdata": {
         "Damage": 300,
+        "StunDuration": 3,
         "SplashDamage": [
           {
             "Damage": 50,
@@ -1661,7 +2711,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["puffshroom_spore"],
+      "aliases": [
+        "puffshroom_spore"
+      ],
       "objdata": {
         "Damage": 20,
         "Size": {
@@ -1672,7 +2724,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["puffshroom_spore1"],
+      "aliases": [
+        "puffshroom_spore1"
+      ],
       "objdata": {
         "SpeedMult": 1.5,
         "Damage": 60,
@@ -1684,7 +2738,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["puffshroom_spore2"],
+      "aliases": [
+        "puffshroom_spore2"
+      ],
       "objdata": {
         "SpeedMult": 2,
         "Damage": 100,
@@ -1696,7 +2752,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["scaredyshroom_spore"],
+      "aliases": [
+        "scaredyshroom_spore"
+      ],
       "objdata": {
         "Damage": 50,
         "Size": {
@@ -1719,7 +2777,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["scaredyshroom_spore1"],
+      "aliases": [
+        "scaredyshroom_spore1"
+      ],
       "objdata": {
         "Damage": 32.5,
         "Size": {
@@ -1743,7 +2803,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["scaredyshroom_spore2"],
+      "aliases": [
+        "scaredyshroom_spore2"
+      ],
       "objdata": {
         "Damage": 40,
         "Size": {
@@ -1768,7 +2830,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["scaredyshroom_spore_mint"],
+      "aliases": [
+        "scaredyshroom_spore_mint"
+      ],
       "objdata": {
         "KnockbackDistance": 0.35,
         "Damage": 75,
@@ -1781,7 +2845,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["bowling0"],
+      "aliases": [
+        "bowling0"
+      ],
       "objdata": {
         "Damage": 40,
         "Size": {
@@ -1792,7 +2858,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["bowling1"],
+      "aliases": [
+        "bowling1"
+      ],
       "objdata": {
         "Damage": 120,
         "Size": {
@@ -1803,7 +2871,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["bowling2"],
+      "aliases": [
+        "bowling2"
+      ],
       "objdata": {
         "Damage": 180,
         "Size": {
@@ -1814,7 +2884,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["bowling0_mint"],
+      "aliases": [
+        "bowling0_mint"
+      ],
       "objdata": {
         "Damage": 400,
         "Size": {
@@ -1825,7 +2897,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["bowling1_mint"],
+      "aliases": [
+        "bowling1_mint"
+      ],
       "objdata": {
         "Damage": 1200,
         "Size": {
@@ -1836,7 +2910,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["bowling2_mint"],
+      "aliases": [
+        "bowling2_mint"
+      ],
       "objdata": {
         "Damage": 1800,
         "Size": {
@@ -1847,7 +2923,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["bowling_pf"],
+      "aliases": [
+        "bowling_pf"
+      ],
       "objdata": {
         "Damage": 600,
         "ShakesScreenOnImpact": true,
@@ -1869,7 +2947,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["bowling_pf_mint"],
+      "aliases": [
+        "bowling_pf_mint"
+      ],
       "objdata": {
         "Damage": 6000,
         "ShakesScreenOnImpact": true,
@@ -1891,7 +2971,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["bowling_explode_o_nut"],
+      "aliases": [
+        "bowling_explode_o_nut"
+      ],
       "objdata": {
         "SupressArmorProtection": true,
         "DamageType": "fire",
@@ -1916,7 +2998,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["bowling_iceberg"],
+      "aliases": [
+        "bowling_iceberg"
+      ],
       "objdata": {
         "ChillDuration": 3,
         "FreezeDuration": 7,
@@ -1939,7 +3023,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["bowling_infinut"],
+      "aliases": [
+        "bowling_infinut"
+      ],
       "objdata": {
         "Damage": 1000,
         "DamageBowlingLevel": 1,
@@ -1954,7 +3040,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["bowling_primal_wallnut"],
+      "aliases": [
+        "bowling_primal_wallnut"
+      ],
       "objdata": {
         "Damage": 1000,
         "DamageBowlingLevel": 1,
@@ -1979,7 +3067,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["bowling_tallnut"],
+      "aliases": [
+        "bowling_tallnut"
+      ],
       "objdata": {
         "DamagePerHit": 1800,
         "Damage": 1800,
@@ -1994,7 +3084,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["bowling_wallnut"],
+      "aliases": [
+        "bowling_wallnut"
+      ],
       "objdata": {
         "Damage": 1000,
         "DamageBowlingLevel": 1,
@@ -2009,7 +3101,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["guacodile"],
+      "aliases": [
+        "guacodile"
+      ],
       "objdata": {
         "Damage": 30,
         "Size": {
@@ -2020,7 +3114,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["guacodile1"],
+      "aliases": [
+        "guacodile1"
+      ],
       "objdata": {
         "SpeedMult": 1.5,
         "Damage": 60,
@@ -2032,7 +3128,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["guacodile2"],
+      "aliases": [
+        "guacodile2"
+      ],
       "objdata": {
         "SpeedMult": 2,
         "Damage": 100,
@@ -2044,7 +3142,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["guacodile_child"],
+      "aliases": [
+        "guacodile_child"
+      ],
       "objdata": {
         "DamagePerHit": 70,
         "IgnoredBy3SectionStaff": true,
@@ -2057,7 +3157,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["guacodile_child_mint"],
+      "aliases": [
+        "guacodile_child_mint"
+      ],
       "objdata": {
         "DamagePerHit": 140,
         "IgnoredBy3SectionStaff": true,
@@ -2070,7 +3172,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["homing_thistle"],
+      "aliases": [
+        "homing_thistle"
+      ],
       "objdata": {
         "Damage": 45,
         "DestroysBalloons": true,
@@ -2082,7 +3186,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["homing_thistle1"],
+      "aliases": [
+        "homing_thistle1"
+      ],
       "objdata": {
         "SpeedMult": 1.5,
         "Damage": 160,
@@ -2095,7 +3201,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["homing_thistle2"],
+      "aliases": [
+        "homing_thistle2"
+      ],
       "objdata": {
         "SpeedMult": 2,
         "Damage": 200,
@@ -2108,7 +3216,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["homing_thistle_pf"],
+      "aliases": [
+        "homing_thistle_pf"
+      ],
       "objdata": {
         "Damage": 240,
         "DestroysBalloons": true,
@@ -2120,7 +3230,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["parsnip_child"],
+      "aliases": [
+        "parsnip_child"
+      ],
       "objdata": {
         "DamagePerHit": 140,
         "CannotBeReversedByJester": true,
@@ -2132,7 +3244,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["parsnip_child_small"],
+      "aliases": [
+        "parsnip_child_small"
+      ],
       "objdata": {
         "DamagePerHit": 140,
         "CannotBeReversedByJester": true,
@@ -2144,7 +3258,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["parsnip_child_mint"],
+      "aliases": [
+        "parsnip_child_mint"
+      ],
       "objdata": {
         "DamagePerHit": 700,
         "CannotBeReversedByJester": true,
@@ -2156,7 +3272,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["parsnip_child_small_mint"],
+      "aliases": [
+        "parsnip_child_small_mint"
+      ],
       "objdata": {
         "DamagePerHit": 700,
         "CannotBeReversedByJester": true,
@@ -2168,7 +3286,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["seashroom_spore"],
+      "aliases": [
+        "seashroom_spore"
+      ],
       "objdata": {
         "Damage": 20,
         "Size": {
@@ -2179,16 +3299,20 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["hollyleaf"],
+      "aliases": [
+        "hollyleaf"
+      ],
       "objdata": {
         "PlantTypeToSpawn": "hollybarrierleaf",
-        "Damage": 20,
+        "Damage": 200,
         "KnockbackDistance": 1,
         "CannotBeReversedByJester": true,
-        "PlantTypesToReplace": ["hollybarrierleaf"],
+        "PlantTypesToReplace": [
+          "hollybarrierleaf"
+        ],
         "SplashDamage": [
           {
-            "Damage": 20,
+            "Damage": 200,
             "KnockbackDistance": 1,
             "Range": {
               "w": 3,
@@ -2204,7 +3328,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["hollyleaf_pf"],
+      "aliases": [
+        "hollyleaf_pf"
+      ],
       "objdata": {
         "PlantTypeToSpawn": "hollybarrierleafplantfood",
         "Damage": 200,
@@ -2232,7 +3358,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["banana"],
+      "aliases": [
+        "banana"
+      ],
       "objdata": {
         "Damage": 1800,
         "ShakesScreenOnImpact": true,
@@ -2254,7 +3382,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["banana1"],
+      "aliases": [
+        "banana1"
+      ],
       "objdata": {
         "Damage": 2700,
         "ShakesScreenOnImpact": true,
@@ -2276,7 +3406,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["banana2"],
+      "aliases": [
+        "banana2"
+      ],
       "objdata": {
         "Damage": 3200,
         "ShakesScreenOnImpact": true,
@@ -2298,7 +3430,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["armamint"],
+      "aliases": [
+        "armamint"
+      ],
       "objdata": {
         "Damage": 900,
         "StunDuration": 5,
@@ -2322,7 +3456,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["missiletoe"],
+      "aliases": [
+        "missiletoe"
+      ],
       "objdata": {
         "Damage": 560,
         "ChillDuration": 10,
@@ -2354,7 +3490,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["missiletoe1"],
+      "aliases": [
+        "missiletoe1"
+      ],
       "objdata": {
         "Damage": 1120,
         "SpeedMult": 1.5,
@@ -2387,7 +3525,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["missiletoe2"],
+      "aliases": [
+        "missiletoe2"
+      ],
       "objdata": {
         "Damage": 2240,
         "SpeedMult": 2,
@@ -2420,7 +3560,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["sapfling"],
+      "aliases": [
+        "sapfling"
+      ],
       "objdata": {
         "CannotBeReversedByJester": true,
         "Size": {
@@ -2435,7 +3577,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["gumnut"],
+      "aliases": [
+        "gumnut"
+      ],
       "objdata": {
         "Damage": 0,
         "IgnoreTombstones": true,
@@ -2450,7 +3594,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["sapfling_pf"],
+      "aliases": [
+        "sapfling_pf"
+      ],
       "objdata": {
         "CannotBeReversedByJester": true,
         "Size": {
@@ -2465,7 +3611,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pepper"],
+      "aliases": [
+        "pepper"
+      ],
       "objdata": {
         "Damage": 60,
         "DamageType": "fire",
@@ -2486,7 +3634,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pepper1"],
+      "aliases": [
+        "pepper1"
+      ],
       "objdata": {
         "Damage": 150,
         "DamageType": "fire",
@@ -2507,7 +3657,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pepper2"],
+      "aliases": [
+        "pepper2"
+      ],
       "objdata": {
         "Damage": 250,
         "DamageType": "fire",
@@ -2528,7 +3680,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pepper_pf"],
+      "aliases": [
+        "pepper_pf"
+      ],
       "objdata": {
         "Damage": 350,
         "DamageType": "fire",
@@ -2549,10 +3703,14 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["blooming_heart"],
+      "aliases": [
+        "blooming_heart"
+      ],
       "objdata": {
         "Damage": 40,
-        "DefenceRateList": [0.9],
+        "DefenceRateList": [
+          0.9
+        ],
         "Size": {
           "w": 15,
           "h": 15
@@ -2561,10 +3719,15 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["blooming_heart1"],
+      "aliases": [
+        "blooming_heart1"
+      ],
       "objdata": {
         "Damage": 120,
-        "DefenceRateList": [0.9, 0.9],
+        "DefenceRateList": [
+          0.9,
+          0.9
+        ],
         "Size": {
           "w": 15,
           "h": 15
@@ -2573,10 +3736,16 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["blooming_heart2"],
+      "aliases": [
+        "blooming_heart2"
+      ],
       "objdata": {
         "Damage": 200,
-        "DefenceRateList": [0.9, 0.9, 0.9],
+        "DefenceRateList": [
+          0.9,
+          0.9,
+          0.9
+        ],
         "Size": {
           "w": 15,
           "h": 15
@@ -2585,10 +3754,16 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["blooming_heart_pf"],
+      "aliases": [
+        "blooming_heart_pf"
+      ],
       "objdata": {
         "Damage": 300,
-        "DefenceRateList": [0.8, 0.8, 0.8],
+        "DefenceRateList": [
+          0.8,
+          0.8,
+          0.8
+        ],
         "Size": {
           "w": 15,
           "h": 15
@@ -2597,7 +3772,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["rotobaga"],
+      "aliases": [
+        "rotobaga"
+      ],
       "objdata": {
         "Damage": 10,
         "Size": {
@@ -2608,7 +3785,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["rotobaga1"],
+      "aliases": [
+        "rotobaga1"
+      ],
       "objdata": {
         "SpeedMult": 1.5,
         "Damage": 30,
@@ -2620,7 +3799,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["rotobaga2"],
+      "aliases": [
+        "rotobaga2"
+      ],
       "objdata": {
         "SpeedMult": 2,
         "Damage": 50,
@@ -2632,7 +3813,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["rotobaga_pf"],
+      "aliases": [
+        "rotobaga_pf"
+      ],
       "objdata": {
         "Damage": 20,
         "Size": {
@@ -2643,7 +3826,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["redstinger"],
+      "aliases": [
+        "redstinger"
+      ],
       "objdata": {
         "Damage": 30,
         "Size": {
@@ -2654,7 +3839,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["redstinger1"],
+      "aliases": [
+        "redstinger1"
+      ],
       "objdata": {
         "SpeedMult": 1.5,
         "Damage": 90,
@@ -2666,7 +3853,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["redstinger2"],
+      "aliases": [
+        "redstinger2"
+      ],
       "objdata": {
         "SpeedMult": 2,
         "Damage": 150,
@@ -2678,7 +3867,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["redstinger_weak"],
+      "aliases": [
+        "redstinger_weak"
+      ],
       "objdata": {
         "Damage": 20,
         "Size": {
@@ -2689,7 +3880,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["akee"],
+      "aliases": [
+        "akee"
+      ],
       "objdata": {
         "Damage": 60,
         "MaxHitCount": {
@@ -2704,7 +3897,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["akee_pf"],
+      "aliases": [
+        "akee_pf"
+      ],
       "objdata": {
         "Damage": 450,
         "MaxHitCount": {
@@ -2719,7 +3914,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["akee_mint"],
+      "aliases": [
+        "akee_mint"
+      ],
       "objdata": {
         "Damage": 300,
         "MaxHitCount": {
@@ -2734,7 +3931,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["akee_pf_mint"],
+      "aliases": [
+        "akee_pf_mint"
+      ],
       "objdata": {
         "Damage": 2250,
         "MaxHitCount": {
@@ -2749,7 +3948,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["dandelion"],
+      "aliases": [
+        "dandelion"
+      ],
       "objdata": {
         "Damage": 60,
         "SplashDamage": [
@@ -2769,7 +3970,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["dandelion1"],
+      "aliases": [
+        "dandelion1"
+      ],
       "objdata": {
         "Damage": 180,
         "SplashDamage": [
@@ -2789,7 +3992,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["dandelion2"],
+      "aliases": [
+        "dandelion2"
+      ],
       "objdata": {
         "Damage": 300,
         "SplashDamage": [
@@ -2809,7 +4014,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["dandelion_pf"],
+      "aliases": [
+        "dandelion_pf"
+      ],
       "objdata": {
         "Damage": 360,
         "SplashDamage": [
@@ -2829,7 +4036,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["dandelion_blew"],
+      "aliases": [
+        "dandelion_blew"
+      ],
       "objdata": {
         "Damage": 35,
         "SplashDamage": [
@@ -2849,7 +4058,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["bamboozle"],
+      "aliases": [
+        "bamboozle"
+      ],
       "objdata": {
         "Damage": 750,
         "IgnoredBy3SectionStaff": true,
@@ -2872,7 +4083,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["strawburst0"],
+      "aliases": [
+        "strawburst0"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "Damage": 200,
@@ -2885,7 +4098,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["strawburst1"],
+      "aliases": [
+        "strawburst1"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "Damage": 400,
@@ -2907,7 +4122,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["strawburst2"],
+      "aliases": [
+        "strawburst2"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "Damage": 900,
@@ -2930,7 +4147,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["strawburst0_mint"],
+      "aliases": [
+        "strawburst0_mint"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "Damage": 600,
@@ -2943,7 +4162,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["strawburst1_mint"],
+      "aliases": [
+        "strawburst1_mint"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "Damage": 1200,
@@ -2965,7 +4186,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["strawburst2_mint"],
+      "aliases": [
+        "strawburst2_mint"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "Damage": 2700,
@@ -2988,7 +4211,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["cactus"],
+      "aliases": [
+        "cactus"
+      ],
       "objdata": {
         "Damage": 35,
         "DestroysBalloons": true,
@@ -3004,7 +4229,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["cactus1"],
+      "aliases": [
+        "cactus1"
+      ],
       "objdata": {
         "SpeedMult": 1.5,
         "Damage": 105,
@@ -3021,7 +4248,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["cactus2"],
+      "aliases": [
+        "cactus2"
+      ],
       "objdata": {
         "SpeedMult": 2,
         "Damage": 175,
@@ -3038,7 +4267,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["cactus_pf"],
+      "aliases": [
+        "cactus_pf"
+      ],
       "objdata": {
         "Damage": 50,
         "DestroysBalloons": true,
@@ -3054,7 +4285,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["cactus_pf1"],
+      "aliases": [
+        "cactus_pf1"
+      ],
       "objdata": {
         "SpeedMult": 1.5,
         "Damage": 150,
@@ -3071,7 +4304,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["cactus_pf2"],
+      "aliases": [
+        "cactus_pf2"
+      ],
       "objdata": {
         "SpeedMult": 2,
         "Damage": 250,
@@ -3088,7 +4323,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["sporeshroom_spore"],
+      "aliases": [
+        "sporeshroom_spore"
+      ],
       "objdata": {
         "Damage": 100,
         "CarriesSporeShroom": true,
@@ -3100,7 +4337,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["sporeshroom_spore1"],
+      "aliases": [
+        "sporeshroom_spore1"
+      ],
       "objdata": {
         "Damage": 300,
         "CarriesSporeShroom": true,
@@ -3112,7 +4351,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["sporeshroom_spore2"],
+      "aliases": [
+        "sporeshroom_spore2"
+      ],
       "objdata": {
         "Damage": 500,
         "CarriesSporeShroom": true,
@@ -3124,7 +4365,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["sporeshroom_spore_pf"],
+      "aliases": [
+        "sporeshroom_spore_pf"
+      ],
       "objdata": {
         "Damage": 1800,
         "CarriesSporeShroom": true,
@@ -3136,7 +4379,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["grapeshot"],
+      "aliases": [
+        "grapeshot"
+      ],
       "objdata": {
         "MaxHitCount": 5,
         "Damage": 200,
@@ -3148,7 +4393,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["grapeshot_mint"],
+      "aliases": [
+        "grapeshot_mint"
+      ],
       "objdata": {
         "MaxHitCount": 16,
         "Damage": 600,
@@ -3160,7 +4407,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_primal"],
+      "aliases": [
+        "pea_primal"
+      ],
       "objdata": {
         "Damage": 50,
         "YellowIgnitedType": "pea_primal_flame_yellow",
@@ -3174,7 +4423,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_primal1"],
+      "aliases": [
+        "pea_primal1"
+      ],
       "objdata": {
         "Damage": 150,
         "YellowIgnitedType": "pea_primal1_flame_yellow",
@@ -3188,7 +4439,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_primal2"],
+      "aliases": [
+        "pea_primal2"
+      ],
       "objdata": {
         "Damage": 300,
         "YellowIgnitedType": "pea_primal2_flame_yellow",
@@ -3202,7 +4455,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_primal_flame_yellow"],
+      "aliases": [
+        "pea_primal_flame_yellow"
+      ],
       "objdata": {
         "Damage": 50,
         "BlueIgnitedType": "pea_primal_flame_blue",
@@ -3218,7 +4473,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_primal1_flame_yellow"],
+      "aliases": [
+        "pea_primal1_flame_yellow"
+      ],
       "objdata": {
         "Damage": 150,
         "BlueIgnitedType": "pea_primal1_flame_blue",
@@ -3234,7 +4491,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_primal2_flame_yellow"],
+      "aliases": [
+        "pea_primal2_flame_yellow"
+      ],
       "objdata": {
         "Damage": 300,
         "BlueIgnitedType": "pea_primal2_flame_blue",
@@ -3250,7 +4509,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_primal_flame_blue"],
+      "aliases": [
+        "pea_primal_flame_blue"
+      ],
       "objdata": {
         "Damage": 50,
         "MeltsIceTile": true,
@@ -3265,7 +4526,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_primal1_flame_blue"],
+      "aliases": [
+        "pea_primal1_flame_blue"
+      ],
       "objdata": {
         "Damage": 150,
         "MeltsIceTile": true,
@@ -3280,7 +4543,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_primal2_flame_blue"],
+      "aliases": [
+        "pea_primal2_flame_blue"
+      ],
       "objdata": {
         "Damage": 300,
         "MeltsIceTile": true,
@@ -3295,7 +4560,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["meteor"],
+      "aliases": [
+        "meteor"
+      ],
       "objdata": {
         "Damage": 250,
         "SuppressArmorImpactSound": true,
@@ -3321,7 +4588,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["meteor_mint"],
+      "aliases": [
+        "meteor_mint"
+      ],
       "objdata": {
         "Damage": 500,
         "SuppressArmorImpactSound": true,
@@ -3347,7 +4616,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_shadow"],
+      "aliases": [
+        "pea_shadow"
+      ],
       "objdata": {
         "CancelsKnockbackFlying": true,
         "Damage": 40,
@@ -3359,7 +4630,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_shadow1"],
+      "aliases": [
+        "pea_shadow1"
+      ],
       "objdata": {
         "CancelsKnockbackFlying": true,
         "SpeedMult": 1.5,
@@ -3372,7 +4645,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_shadow2"],
+      "aliases": [
+        "pea_shadow2"
+      ],
       "objdata": {
         "CancelsKnockbackFlying": true,
         "SpeedMult": 2,
@@ -3385,7 +4660,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_shadow_pf_0"],
+      "aliases": [
+        "pea_shadow_pf_0"
+      ],
       "objdata": {
         "CancelsKnockbackFlying": true,
         "Damage": 400,
@@ -3409,7 +4686,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_shadow_pf_1"],
+      "aliases": [
+        "pea_shadow_pf_1"
+      ],
       "objdata": {
         "CancelsKnockbackFlying": true,
         "Damage": 800,
@@ -3433,7 +4712,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_shadow_pf_2"],
+      "aliases": [
+        "pea_shadow_pf_2"
+      ],
       "objdata": {
         "CancelsKnockbackFlying": true,
         "Damage": 1200,
@@ -3457,7 +4738,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_sky"],
+      "aliases": [
+        "pea_sky"
+      ],
       "objdata": {
         "CancelsKnockbackFlying": true,
         "CannotInterruptOtherKnockback": true,
@@ -3482,7 +4765,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_sky1"],
+      "aliases": [
+        "pea_sky1"
+      ],
       "objdata": {
         "CancelsKnockbackFlying": true,
         "CannotInterruptOtherKnockback": true,
@@ -3508,7 +4793,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_sky2"],
+      "aliases": [
+        "pea_sky2"
+      ],
       "objdata": {
         "CancelsKnockbackFlying": true,
         "CannotInterruptOtherKnockback": true,
@@ -3534,7 +4821,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_sky_flame_yellow"],
+      "aliases": [
+        "pea_sky_flame_yellow"
+      ],
       "objdata": {
         "CancelsKnockbackFlying": true,
         "CannotInterruptOtherKnockback": true,
@@ -3563,7 +4852,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_sky1_flame_yellow"],
+      "aliases": [
+        "pea_sky1_flame_yellow"
+      ],
       "objdata": {
         "CancelsKnockbackFlying": true,
         "CannotInterruptOtherKnockback": true,
@@ -3593,7 +4884,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_sky2_flame_yellow"],
+      "aliases": [
+        "pea_sky2_flame_yellow"
+      ],
       "objdata": {
         "CancelsKnockbackFlying": true,
         "CannotInterruptOtherKnockback": true,
@@ -3623,7 +4916,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_sky_flame_blue"],
+      "aliases": [
+        "pea_sky_flame_blue"
+      ],
       "objdata": {
         "CancelsKnockbackFlying": true,
         "CannotInterruptOtherKnockback": true,
@@ -3651,7 +4946,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_sky1_flame_blue"],
+      "aliases": [
+        "pea_sky1_flame_blue"
+      ],
       "objdata": {
         "CancelsKnockbackFlying": true,
         "CannotInterruptOtherKnockback": true,
@@ -3680,7 +4977,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["pea_sky2_flame_blue"],
+      "aliases": [
+        "pea_sky2_flame_blue"
+      ],
       "objdata": {
         "CancelsKnockbackFlying": true,
         "CannotInterruptOtherKnockback": true,
@@ -3709,7 +5008,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["sky_bolt_positive"],
+      "aliases": [
+        "sky_bolt_positive"
+      ],
       "objdata": {
         "CannotBeReversedByJester": true,
         "IgnoredBy3SectionStaff": true,
@@ -3723,7 +5024,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["sky_bolt_negative"],
+      "aliases": [
+        "sky_bolt_negative"
+      ],
       "objdata": {
         "CannotBeReversedByJester": true,
         "IgnoredBy3SectionStaff": true,
@@ -3737,7 +5040,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["shootingstar"],
+      "aliases": [
+        "shootingstar"
+      ],
       "objdata": {
         "Damage": 20,
         "Size": {
@@ -3748,7 +5053,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["shootingstar1"],
+      "aliases": [
+        "shootingstar1"
+      ],
       "objdata": {
         "Damage": 40,
         "Size": {
@@ -3759,7 +5066,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["shootingstar2"],
+      "aliases": [
+        "shootingstar2"
+      ],
       "objdata": {
         "Damage": 60,
         "Size": {
@@ -3770,7 +5079,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["shootingstar_pf"],
+      "aliases": [
+        "shootingstar_pf"
+      ],
       "objdata": {
         "Damage": 400,
         "Size": {
@@ -3781,17 +5092,19 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["anthurium_bolt"],
+      "aliases": [
+        "anthurium_bolt"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "CannotBeReversedByJester": true,
         "DamageType": "electricity",
         "Damage": 35,
-        "StunDuration": 0.45,
         "Size": {
           "w": 25,
           "h": 25
         },
+        "StunDuration": 0.45,
         "SplashDamage": [
           {
             "Damage": 20,
@@ -3806,7 +5119,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["anthurium_bolt1"],
+      "aliases": [
+        "anthurium_bolt1"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "CannotBeReversedByJester": true,
@@ -3821,17 +5136,20 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["anthurium_bolt2"],
+      "aliases": [
+        "anthurium_bolt2"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "CannotBeReversedByJester": true,
         "DamageType": "electricity",
         "Damage": 100,
-        "StunDuration": 0.3,
+        "SpeedMult": 2,
         "Size": {
           "w": 25,
           "h": 25
         },
+        "StunDuration": 0.3,
         "SplashDamage": [
           {
             "Damage": 40,
@@ -3846,17 +5164,19 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["anthurium_bolt_big"],
+      "aliases": [
+        "anthurium_bolt_big"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "CannotBeReversedByJester": true,
         "DamageType": "electricity",
         "Damage": 400,
-        "StunDuration": 1.25,
         "Size": {
           "w": 25,
           "h": 25
         },
+        "StunDuration": 1.25,
         "SplashDamage": [
           {
             "Damage": 100,
@@ -3871,7 +5191,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["anthurium_bolt_big1"],
+      "aliases": [
+        "anthurium_bolt_big1"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "CannotBeReversedByJester": true,
@@ -3886,7 +5208,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["anthurium_bolt_big2"],
+      "aliases": [
+        "anthurium_bolt_big2"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "CannotBeReversedByJester": true,
@@ -3901,7 +5225,83 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["sea_pea"],
+      "aliases": [
+        "pea_commando"
+      ],
+      "objdata": {
+        "Damage": 150,
+        "YellowIgnitedType": "pea_commando_flame_yellow",
+        "BlueIgnitedType": "pea_commando_flame_blue",
+        "SplashDamage": [
+          {
+            "Damage": 75,
+            "Range": {
+              "w": 1,
+              "h": 1
+            }
+          }
+        ],
+        "Size": {
+          "w": 20,
+          "h": 20
+        }
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea_commando1"
+      ],
+      "objdata": {
+        "Damage": 450,
+        "SpeedMult": 1.5,
+        "YellowIgnitedType": "pea_commando1_flame_yellow",
+        "BlueIgnitedType": "pea_commando1_flame_blue",
+        "SplashDamage": [
+          {
+            "Damage": 225,
+            "Range": {
+              "w": 1,
+              "h": 1
+            }
+          }
+        ],
+        "Size": {
+          "w": 20,
+          "h": 20
+        }
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "pea_commando2"
+      ],
+      "objdata": {
+        "Damage": 750,
+        "SpeedMult": 2,
+        "YellowIgnitedType": "pea_commando2_flame_yellow",
+        "BlueIgnitedType": "pea_commando2_flame_blue",
+        "SplashDamage": [
+          {
+            "Damage": 375,
+            "Range": {
+              "w": 1,
+              "h": 1
+            }
+          }
+        ],
+        "Size": {
+          "w": 20,
+          "h": 20
+        }
+      }
+    },
+    {
+      "objclass": "ProjectileProperties",
+      "aliases": [
+        "sea_pea"
+      ],
       "objdata": {
         "Damage": 30,
         "YellowIgnitedType": "sea_pea_flame",
@@ -3914,7 +5314,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["sea_pea1"],
+      "aliases": [
+        "sea_pea1"
+      ],
       "objdata": {
         "Damage": 90,
         "SpeedMult": 1.5,
@@ -3928,7 +5330,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["sea_pea2"],
+      "aliases": [
+        "sea_pea2"
+      ],
       "objdata": {
         "Damage": 150,
         "SpeedMult": 2,
@@ -3942,7 +5346,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["sea_pea_flame"],
+      "aliases": [
+        "sea_pea_flame"
+      ],
       "objdata": {
         "Damage": 30,
         "YellowIgnitedType": "sea_pea_flame_yellow",
@@ -3964,7 +5370,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["sea_pea1_flame"],
+      "aliases": [
+        "sea_pea1_flame"
+      ],
       "objdata": {
         "Damage": 90,
         "SpeedMult": 1.5,
@@ -3987,7 +5395,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["sea_pea2_flame"],
+      "aliases": [
+        "sea_pea2_flame"
+      ],
       "objdata": {
         "Damage": 150,
         "SpeedMult": 2,
@@ -4010,7 +5420,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["nightshade"],
+      "aliases": [
+        "nightshade"
+      ],
       "objdata": {
         "Damage": 200,
         "Size": {
@@ -4021,7 +5433,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["nightshade_mega"],
+      "aliases": [
+        "nightshade_mega"
+      ],
       "objdata": {
         "Damage": 400,
         "Size": {
@@ -4032,7 +5446,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["nightshade_mint"],
+      "aliases": [
+        "nightshade_mint"
+      ],
       "objdata": {
         "Damage": 1000,
         "Size": {
@@ -4043,7 +5459,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["nightshade_mega_mint"],
+      "aliases": [
+        "nightshade_mega_mint"
+      ],
       "objdata": {
         "Damage": 2000,
         "Size": {
@@ -4054,7 +5472,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["nightshade_pf"],
+      "aliases": [
+        "nightshade_pf"
+      ],
       "objdata": {
         "Damage": 400,
         "Size": {
@@ -4065,7 +5485,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["nightshade_pf_mega"],
+      "aliases": [
+        "nightshade_pf_mega"
+      ],
       "objdata": {
         "Damage": 800,
         "Size": {
@@ -4076,7 +5498,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["dusklobber"],
+      "aliases": [
+        "dusklobber"
+      ],
       "objdata": {
         "Damage": 40,
         "SplashDamage": [
@@ -4096,7 +5520,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["dusklobber1"],
+      "aliases": [
+        "dusklobber1"
+      ],
       "objdata": {
         "Damage": 120,
         "SplashDamage": [
@@ -4116,7 +5542,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["dusklobber2"],
+      "aliases": [
+        "dusklobber2"
+      ],
       "objdata": {
         "Damage": 200,
         "SplashDamage": [
@@ -4136,7 +5564,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["dusklobber_pf"],
+      "aliases": [
+        "dusklobber_pf"
+      ],
       "objdata": {
         "Damage": 200,
         "SplashDamage": [
@@ -4156,7 +5586,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["cranjelly"],
+      "aliases": [
+        "cranjelly"
+      ],
       "objdata": {
         "Damage": 20,
         "LiquidType": "cranjelly",
@@ -4171,7 +5603,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["dragonfruit"],
+      "aliases": [
+        "dragonfruit"
+      ],
       "objdata": {
         "Damage": 100,
         "SplashDamage": [
@@ -4191,7 +5625,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["dragonfruit1"],
+      "aliases": [
+        "dragonfruit1"
+      ],
       "objdata": {
         "Damage": 100,
         "SplashDamage": [
@@ -4211,7 +5647,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["dragonfruit2"],
+      "aliases": [
+        "dragonfruit2"
+      ],
       "objdata": {
         "Damage": 100,
         "SplashDamage": [
@@ -4231,7 +5669,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["dragonfruit_pf"],
+      "aliases": [
+        "dragonfruit_pf"
+      ],
       "objdata": {
         "Damage": 200,
         "SplashDamage": [
@@ -4251,7 +5691,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["tombraiser_bone"],
+      "aliases": [
+        "tombraiser_bone"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "Damage": 20,
@@ -4266,7 +5708,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["octopus"],
+      "aliases": [
+        "octopus"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "CannotBeReversedByJester": true,
@@ -4278,7 +5722,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["hunter_snowball"],
+      "aliases": [
+        "hunter_snowball"
+      ],
       "objdata": {
         "ChillDuration": 5,
         "FreezeDuration": 10,
@@ -4291,7 +5737,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["abbot_chi"],
+      "aliases": [
+        "abbot_chi"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "Damage": 200,
@@ -4307,7 +5755,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["kongfu_boss_chi_chi"],
+      "aliases": [
+        "kongfu_boss_chi_chi"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "Damage": 400,
@@ -4332,7 +5782,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["kongfu_boss_explode_bomb"],
+      "aliases": [
+        "kongfu_boss_explode_bomb"
+      ],
       "objdata": {
         "SupressArmorProtection": true,
         "Damage": 1800,
@@ -4344,12 +5796,16 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["kongfu_boss_blade_chi"],
+      "aliases": [
+        "kongfu_boss_blade_chi"
+      ],
       "objdata": {}
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["eighties_gargantuar_wave"],
+      "aliases": [
+        "eighties_gargantuar_wave"
+      ],
       "objdata": {
         "Damage": 1000,
         "CannotBeReversedByJester": true,
@@ -4362,7 +5818,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["eighties_speaker_wave"],
+      "aliases": [
+        "eighties_speaker_wave"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "CannotBeReversedByJester": true,
@@ -4375,7 +5833,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["busketball"],
+      "aliases": [
+        "busketball"
+      ],
       "objdata": {
         "Damage": 75,
         "Size": {
@@ -4386,7 +5846,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["zomboss_lostcity_sandbag"],
+      "aliases": [
+        "zomboss_lostcity_sandbag"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "Damage": 20,
@@ -4400,7 +5862,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["kongfu_boss_chi_rack"],
+      "aliases": [
+        "kongfu_boss_chi_rack"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "SupressArmorProtection": true,
@@ -4435,7 +5899,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["zomboss_missile_egypt"],
+      "aliases": [
+        "zomboss_missile_egypt"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "SupressArmorProtection": true,
@@ -4464,7 +5930,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["zomboss_missile_egypt2"],
+      "aliases": [
+        "zomboss_missile_egypt2"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "SupressArmorProtection": true,
@@ -4493,7 +5961,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["zomboss_missile_dino"],
+      "aliases": [
+        "zomboss_missile_dino"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "TileCrackleTime": 10,
@@ -4519,7 +5989,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["zomboss_missile_cowboy"],
+      "aliases": [
+        "zomboss_missile_cowboy"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "SupressArmorProtection": true,
@@ -4544,7 +6016,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["zomboss_missile_future"],
+      "aliases": [
+        "zomboss_missile_future"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "DestroysTiles": true,
@@ -4570,7 +6044,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["zomboss_missile_dark"],
+      "aliases": [
+        "zomboss_missile_dark"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "SupressArmorProtection": true,
@@ -4589,7 +6065,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["zomboss_missile_iceage"],
+      "aliases": [
+        "zomboss_missile_iceage"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "KillsInsteadOfBurning": true,
@@ -4623,7 +6101,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["powerup_snow"],
+      "aliases": [
+        "powerup_snow"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "Damage": 450,
@@ -4655,7 +6135,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["trap_boulder"],
+      "aliases": [
+        "trap_boulder"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "CannotBeReversedByJester": true,
@@ -4667,7 +6149,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["mower_modern"],
+      "aliases": [
+        "mower_modern"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "SuppressArmorImpactSound": true,
@@ -4681,7 +6165,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["mower_egypt"],
+      "aliases": [
+        "mower_egypt"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "SuppressArmorImpactSound": true,
@@ -4695,7 +6181,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["mower_pirate"],
+      "aliases": [
+        "mower_pirate"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "SuppressArmorImpactSound": true,
@@ -4709,7 +6197,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["mower_cowboy"],
+      "aliases": [
+        "mower_cowboy"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "SuppressArmorImpactSound": true,
@@ -4723,7 +6213,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["mower_kongfu"],
+      "aliases": [
+        "mower_kongfu"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "SuppressArmorImpactSound": true,
@@ -4737,7 +6229,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["mower_future"],
+      "aliases": [
+        "mower_future"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "SuppressArmorImpactSound": true,
@@ -4751,7 +6245,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["mower_dark"],
+      "aliases": [
+        "mower_dark"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "SuppressArmorImpactSound": true,
@@ -4765,7 +6261,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["mower_beach"],
+      "aliases": [
+        "mower_beach"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "SuppressArmorImpactSound": true,
@@ -4779,7 +6277,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["mower_iceage"],
+      "aliases": [
+        "mower_iceage"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "SuppressArmorImpactSound": true,
@@ -4793,7 +6293,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["mower_lostcity"],
+      "aliases": [
+        "mower_lostcity"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "SuppressArmorImpactSound": true,
@@ -4807,7 +6309,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["mower_eighties"],
+      "aliases": [
+        "mower_eighties"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "SuppressArmorImpactSound": true,
@@ -4821,7 +6325,9 @@
     },
     {
       "objclass": "ProjectileProperties",
-      "aliases": ["mower_dino"],
+      "aliases": [
+        "mower_dino"
+      ],
       "objdata": {
         "IgnoredBy3SectionStaff": true,
         "SuppressArmorImpactSound": true,

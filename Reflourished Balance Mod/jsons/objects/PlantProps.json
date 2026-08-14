@@ -4,7 +4,9 @@
   "objects": [
     {
       "objclass": "PlantProperties",
-      "aliases": ["peashooter"],
+      "aliases": [
+        "peashooter"
+      ],
       "objdata": {
         "ShootInterval": 1.35,
         "ShootIntervalAdditional": 0.15,
@@ -26,7 +28,197 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["snappea"],
+      "aliases": [
+        "witchhazel"
+      ],
+      "objdata": {
+        "ShroomType": "puffshroom",
+        "ShroomTypeMint": "fumeshroom",
+        "ShroomTypePlantfood": "toadstool",
+        "ShroomTypePlantfoodMint": "hypnoshroom",
+        "FailedTransDamage": 1200,
+        "FailedTransDamagePlantfood": 2400,
+        "MintDamageFactor": 3,
+        "MaxTransTime": 2,
+        "Cooldown": 45,
+        "CooldownFrom": 0.5,
+        "SunCost": 225,
+        "BeghouledCost": 2000,
+        "Toughness": 300,
+        "Family": "Magic",
+        "RechargeTime": {
+          "Min": 17.5,
+          "Max": 18.5
+        },
+        "AttackInterval": {
+          "Min": 0.5,
+          "Max": 1.5
+        },
+        "MintBoostedProps": {
+          "ResistanceMult": 1,
+          "SpeedMult": 2,
+          "Plantfood": false
+        }
+      }
+    },
+    {
+      "objclass": "PlantProperties",
+      "aliases": [
+        "slingpea"
+      ],
+      "objdata": {
+        "Cooldown": 25,
+        "SunCost": 325,
+        "BeghouledCost": 1000,
+        "Toughness": 300,
+        "PeaType": "pea_sling_0",
+        "PeaCountPerShot": 5,
+        "PeaTypePlantfood": "pea_sling_0_pf",
+        "PeaCountPerShotPlantfood": 10,
+        "PlantfoodShootTime": 4,
+        "Family": "Lobber",
+        "ShootInterval": {
+          "Min": 5,
+          "Max": 6
+        },
+        "MintBoostedProps": {
+          "ResistanceMult": 1,
+          "SpeedMult": 2,
+          "Plantfood": false
+        }
+      }
+    },
+    {
+      "objclass": "PlantProperties",
+      "aliases": [
+        "inferno"
+      ],
+      "objdata": {
+        "Cooldown": 10,
+        "CooldownFrom": 0.4,
+        "SunCost": 350,
+        "BeghouledCost": 2000,
+        "Toughness": 300,
+        "TornadoType": "inferno_tornado",
+        "TornadoTypePlantfood": "inferno_tornado_pf",
+        "Family": "Fire",
+        "ImmuneToIceblock": true,
+        "TornadoInterval": {
+          "Min": 5.95,
+          "Max": 6.05
+        },
+        "WarmingRadius": {
+          "PulseInitialDelay": 0.5,
+          "PulseCooldown": 6,
+          "GridItemDamage": 200
+        },
+        "WarmingRadiusPlantfood": {
+          "PulseInitialDelay": 0.25,
+          "PulseCooldown": 1.5,
+          "GridItemDamage": 100
+        },
+        "MintBoostedProps": {
+          "ResistanceMult": 1,
+          "SpeedMult": 3,
+          "Plantfood": false
+        }
+      }
+    },
+    {
+      "objclass": "PlantProperties",
+      "aliases": [
+        "darkmatterdragonfruit"
+      ],
+      "objdata": {
+        "ShootInterval": 1.85,
+        "ShootIntervalAdditional": 0.15,
+        "Cooldown": 20,
+        "CooldownFrom": 1,
+        "SunCost": 375,
+        "BeghouledCost": 4000,
+        "Toughness": 300,
+        "PeaType": "darkmatter",
+        "PeaTypeShadow": "darkmatter_shadow",
+		"Family": "Fire",
+        "MintDamageFactor": 3,
+        "PlantfoodKnockbackSPS": 1.5,
+        "PlantfoodDuration": 3,
+        "PlantFoodDPS": 450,
+        "PlantFoodSplashDPS": 0,
+        "DarkMatterEffectDuration": 0,
+        "MintBoostedProps": {
+          "ResistanceMult": 99,
+          "SpeedMult": 1,
+          "Plantfood": false
+        }
+      }
+    },
+    {
+      "objclass": "PlantProperties",
+      "aliases": [
+        "poisonpeashooter"
+      ],
+      "objdata": {
+        "ShootInterval": 1.35,
+        "ShootIntervalAdditional": 0.15,
+        "Cooldown": 5,
+        "CooldownFrom": 1,
+        "SunCost": 325,
+        "BeghouledCost": 1500,
+        "Toughness": 300,
+        "PeaType": "pea_goo",
+        "PeaTypePlantfood": "pea_goo_pf",
+        "Family": "Poison",
+        "MintBoostedProps": {
+          "ResistanceMult": 1,
+          "SpeedMult": 2,
+          "Plantfood": false
+        }
+      }
+    },
+    {
+      "objclass": "PlantProperties",
+      "aliases": [
+        "peacommando"
+      ],
+      "objdata": {
+        "Cooldown": 20,
+        "CooldownFrom": 1,
+        "SunCost": 450,
+        "BeghouledCost": 5000,
+        "Toughness": 300,
+        "PlantfoodRayDamage": 600,
+        "PeaType": "pea_commando",
+        "ShootCount": 2,
+        "ShootCountPlantfood": 2,
+        "HeadCountFactor": 1,
+        "HeadCountFactorPlantfood": 2,
+        "Family": "Peashooter",
+        "MintPlantfoodDamageFactor": 5,
+        "FlyTime": {
+          "Min": 3,
+          "Max": 4
+        },
+        "FlyToTargetTime": {
+          "Min": 1,
+          "Max": 2
+        },
+        "AttackInterval": {
+          "Min": 5,
+          "Max": 7
+        },
+        "MintBoostedProps": {
+          "ResistanceMult": 1,
+          "SpeedMult": 2,
+          "Plantfood": false
+        }
+      }
+    },
+    {
+      "objclass": "PlantProperties",
+      "aliases": [
+        "snappea"
+      ],
       "objdata": {
         "Cooldown": 30,
         "CooldownFrom": 0.5,
@@ -49,7 +241,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["asparagus"],
+      "aliases": [
+        "asparagus"
+      ],
       "objdata": {
         "Cooldown": 7.5,
         "CooldownFrom": 0.5,
@@ -74,7 +268,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["shadowpeashooter"],
+      "aliases": [
+        "shadowpeashooter"
+      ],
       "objdata": {
         "ShootInterval": 1.35,
         "ShootIntervalAdditional": 0.15,
@@ -106,7 +302,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["seashooter"],
+      "aliases": [
+        "seashooter"
+      ],
       "objdata": {
         "ShootInterval": 1.35,
         "ShootIntervalAdditional": 0.15,
@@ -130,7 +328,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["atombomb"],
+      "aliases": [
+        "atombomb"
+      ],
       "objdata": {
         "Cooldown": 30,
         "CooldownFrom": 0.75,
@@ -144,7 +344,11 @@
         "SeedlingType": "atombomb_seedling",
         "ImmuneToIceblock": true,
         "MintDamageFactor": 3,
-        "PlantfoodCallingType": ["atombomb", "atombomb_seedling", "seedling"],
+        "PlantfoodCallingType": [
+          "atombomb",
+          "atombomb_seedling",
+          "seedling"
+        ],
         "WarmingRadius": {
           "PulseInitialDelay": 0.5,
           "PulseCooldown": 6,
@@ -164,7 +368,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["seedling"],
+      "aliases": [
+        "seedling"
+      ],
       "objdata": {
         "Cooldown": 20,
         "CooldownFrom": 0.75,
@@ -181,7 +387,11 @@
         "ExplodeProjectileType": "atombomb",
         "SeedlingType": "seedling",
         "MintDamageFactor": 3,
-        "PlantfoodCallingType": ["atombomb", "atombomb_seedling", "seedling"],
+        "PlantfoodCallingType": [
+          "atombomb",
+          "atombomb_seedling",
+          "seedling"
+        ],
         "MintBoostedProps": {
           "ResistanceMult": 1,
           "SpeedMult": 3,
@@ -191,7 +401,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["solarsage"],
+      "aliases": [
+        "solarsage"
+      ],
       "objdata": {
         "MaxAttackTime": 1,
         "PlantfoodEnlightenCount": 3,
@@ -218,7 +430,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["zoybeanpod"],
+      "aliases": [
+        "zoybeanpod"
+      ],
       "objdata": {
         "Cooldown": 20,
         "CooldownFrom": 0.5,
@@ -260,7 +474,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["dusklobber"],
+      "aliases": [
+        "dusklobber"
+      ],
       "objdata": {
         "CabbageType": "dusklobber",
         "CabbageTypePlantfood": "dusklobber_pf",
@@ -282,7 +498,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["sunflower"],
+      "aliases": [
+        "sunflower"
+      ],
       "objdata": {
         "PlantfoodTime": 3,
         "SunValue": 50,
@@ -306,7 +524,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["shinevine"],
+      "aliases": [
+        "shinevine"
+      ],
       "objdata": {
         "AttackInterval": 3,
         "AttackStunDuration": 2,
@@ -336,7 +556,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["primalsunflower"],
+      "aliases": [
+        "primalsunflower"
+      ],
       "objdata": {
         "PlantfoodTime": 1,
         "SunValue": 75,
@@ -360,7 +582,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["moonbean"],
+      "aliases": [
+        "moonbean"
+      ],
       "objdata": {
         "CannotBeHealedByAloe": true,
         "Cooldown": 10,
@@ -387,8 +611,38 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["wallnut"],
+      "aliases": [
+        "mirrornut"
+      ],
       "objdata": {
+        "CallsMirrorNutsOnDamaged": true,
+        "MaxShots": 4,
+        "ShieldLifespan": 7.5,
+        "AccumulatedDamagePerShot": 750,
+        "ShootInterval": 0.25,
+        "DeathRayDamage": 200,
+        "PeaType": "magnifying_grass1",
+        "Cooldown": 15,
+        "CooldownFrom": 1,
+        "SunCost": 150,
+        "BeghouledCost": 1000,
+        "Toughness": 6000,
+        "Family": "Magic",
+        "MintDamageFactor": 2,
+        "MintBoostedProps": {
+          "ResistanceMult": 1,
+          "SpeedMult": 1,
+          "Plantfood": false
+        }
+      }
+    },
+    {
+      "objclass": "PlantProperties",
+      "aliases": [
+        "wallnut"
+      ],
+      "objdata": {
+        "CallsMirrorNutsOnDamaged": true,
         "ArmorToughness": 4000,
         "Cooldown": 20,
         "CooldownFrom": 0.75,
@@ -405,8 +659,11 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["pineapple"],
+      "aliases": [
+        "pineapple"
+      ],
       "objdata": {
+        "CallsMirrorNutsOnDamaged": true,
         "ArmorToughness": 6000,
         "Cooldown": 20,
         "CooldownFrom": 0.75,
@@ -425,8 +682,11 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["murkadamia"],
+      "aliases": [
+        "murkadamia"
+      ],
       "objdata": {
+        "CallsMirrorNutsOnDamaged": true,
         "ShieldToughness": 2000,
         "JellyToughness": 1000,
         "JellyCooldown": 5,
@@ -449,11 +709,12 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["potatomine"],
+      "aliases": [
+        "potatomine"
+      ],
       "objdata": {
         "ChargeTime": 14,
         "Damage": 1800,
-        "StunDuration": 3.5,
         "PlantfoodChildrenCount": 3,
         "Cooldown": 20,
         "CooldownFrom": 0.15,
@@ -466,12 +727,15 @@
           "ResistanceMult": 1,
           "SpeedMult": 3,
           "Plantfood": false
-        }
+        },
+        "StunDuration": 3.5
       }
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["bloominghearts"],
+      "aliases": [
+        "bloominghearts"
+      ],
       "objdata": {
         "CabbageType": "blooming_heart",
         "CabbageTypePlantfood": "blooming_heart_pf",
@@ -493,7 +757,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["cabbagepult"],
+      "aliases": [
+        "cabbagepult"
+      ],
       "objdata": {
         "CabbageType": "cabbage",
         "CabbageTypePlantfood": "cabbage_pf",
@@ -514,7 +780,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["bloomerang"],
+      "aliases": [
+        "bloomerang"
+      ],
       "objdata": {
         "ShootInterval": 2.85,
         "ShootIntervalAdditional": 0.15,
@@ -536,9 +804,10 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["bambooshoot"],
+      "aliases": [
+        "bambooshoot"
+      ],
       "objdata": {
-        "CannotBeGrabbedByParrot": true,
         "Damage": 24,
         "DamagePlantfood": 625,
         "PlantfoodKnockBackDistance": 3,
@@ -557,12 +826,15 @@
           "ResistanceMult": 1,
           "SpeedMult": 2,
           "Plantfood": false
-        }
+        },
+        "CannotBeGrabbedByParrot": true
       }
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["iceburg"],
+      "aliases": [
+        "iceburg"
+      ],
       "objdata": {
         "FreezeDuration": 15,
         "ChillDuration": 20,
@@ -584,8 +856,11 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["lychee"],
+      "aliases": [
+        "lychee"
+      ],
       "objdata": {
+        "CallsMirrorNutsOnDamaged": true,
         "DamagePerHit": 25,
         "DamagePerHitPlantfood": 50,
         "PlantfoodDamageReceiveMult": 0.5,
@@ -606,7 +881,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["bonkchoy"],
+      "aliases": [
+        "bonkchoy"
+      ],
       "objdata": {
         "Damage": 20,
         "DamageHeavy": 30,
@@ -631,7 +908,46 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["repeater"],
+      "aliases": [
+        "wasabiwhip"
+      ],
+      "objdata": {
+        "AttackDamage": 40,
+        "AttackInterval": 0.6,
+        "AttackSplashSamage": 20,
+        "PlantfoodDPS": 400,
+        "PlantfoodDuration": 5,
+        "MaxDistance": 2.5,
+        "Cooldown": 15,
+        "CooldownFrom": 1,
+        "SunCost": 400,
+        "BeghouledCost": 1500,
+        "Toughness": 300,
+        "Family": "Fire",
+        "MintDamageFactor": 3,
+        "ImmuneToIceblock": true,
+        "WarmingRadius": {
+          "PulseInitialDelay": 0.5,
+          "PulseCooldown": 6,
+          "GridItemDamage": 200
+        },
+        "WarmingRadiusPlantfood": {
+          "PulseInitialDelay": 0.25,
+          "PulseCooldown": 1.5,
+          "GridItemDamage": 100
+        },
+        "MintBoostedProps": {
+          "ResistanceMult": 1,
+          "SpeedMult": 2,
+          "Plantfood": false
+        }
+      }
+    },
+    {
+      "objclass": "PlantProperties",
+      "aliases": [
+        "repeater"
+      ],
       "objdata": {
         "ShootInterval": 1.35,
         "ShootIntervalAdditional": 0.15,
@@ -654,7 +970,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["megagatling"],
+      "aliases": [
+        "megagatling"
+      ],
       "objdata": {
         "ShootInterval": 1.35,
         "ShootIntervalAdditional": 0.15,
@@ -677,7 +995,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["scaredyshroom"],
+      "aliases": [
+        "scaredyshroom"
+      ],
       "objdata": {
         "ShootInterval": 2.9,
         "ShootIntervalAdditional": 0.15,
@@ -701,7 +1021,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["fumeshroom"],
+      "aliases": [
+        "fumeshroom"
+      ],
       "objdata": {
         "Damage": 40,
         "ShootInterval": 2.35,
@@ -727,7 +1049,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["gravebuster"],
+      "aliases": [
+        "gravebuster"
+      ],
       "objdata": {
         "CannotBeSheepenedByWizard": true,
         "CannotBePushedByFootballMech": true,
@@ -748,8 +1072,11 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["pumpkin"],
+      "aliases": [
+        "pumpkin"
+      ],
       "objdata": {
+        "CallsMirrorNutsOnDamaged": true,
         "CannotBeKilledBySurfboard": true,
         "ArmorToughness": 4000,
         "Cooldown": 25,
@@ -767,7 +1094,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["bamboobusket"],
+      "aliases": [
+        "bamboobusket"
+      ],
       "objdata": {
         "CannotBeKilledBySurfboard": true,
         "ArmorToughness": 4000,
@@ -787,7 +1116,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["hollybarrierleaf"],
+      "aliases": [
+        "hollybarrierleaf"
+      ],
       "objdata": {
         "CannotBeKilledBySurfboard": false,
         "ArmorToughness": 4000,
@@ -809,7 +1140,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["hollybarrierleafplantfood"],
+      "aliases": [
+        "hollybarrierleafplantfood"
+      ],
       "objdata": {
         "CannotBeKilledBySurfboard": false,
         "ArmorToughness": 4000,
@@ -831,7 +1164,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["gumnut"],
+      "aliases": [
+        "gumnut"
+      ],
       "objdata": {
         "Cooldown": 20,
         "CooldownFrom": 0.75,
@@ -852,7 +1187,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["aloe"],
+      "aliases": [
+        "aloe"
+      ],
       "objdata": {
         "Cooldown": 10,
         "CooldownFrom": 0.5,
@@ -875,7 +1212,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["pvine"],
+      "aliases": [
+        "pvine"
+      ],
       "objdata": {
         "ShootInterval": 1.35,
         "ShootIntervalAdditional": 0.15,
@@ -896,7 +1235,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["floawerPot"],
+      "aliases": [
+        "floawerPot"
+      ],
       "objdata": {
         "CannotBeSheepenedByWizard": true,
         "ToughnessPlantfooded": 1200,
@@ -911,7 +1252,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["firepeashooter"],
+      "aliases": [
+        "firepeashooter"
+      ],
       "objdata": {
         "ShootInterval": 1.35,
         "ShootIntervalAdditional": 0.15,
@@ -945,7 +1288,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["threepeater"],
+      "aliases": [
+        "threepeater"
+      ],
       "objdata": {
         "ShootInterval": 1.35,
         "ShootIntervalAdditional": 0.15,
@@ -967,7 +1312,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["primalpeashooter"],
+      "aliases": [
+        "primalpeashooter"
+      ],
       "objdata": {
         "ShootInterval": 2.85,
         "ShootIntervalAdditional": 0.15,
@@ -991,7 +1338,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["xshot"],
+      "aliases": [
+        "xshot"
+      ],
       "objdata": {
         "ShootInterval": 1.35,
         "ShootIntervalAdditional": 0.15,
@@ -1013,7 +1362,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["homingthistle"],
+      "aliases": [
+        "homingthistle"
+      ],
       "objdata": {
         "PeaType": "homing_thistle",
         "PeaTypePlantfood": "homing_thistle_pf",
@@ -1035,7 +1386,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["starfruit"],
+      "aliases": [
+        "starfruit"
+      ],
       "objdata": {
         "ShootInterval": 1.2,
         "ShootIntervalAdditional": 0.15,
@@ -1057,7 +1410,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["pinkstarfruit"],
+      "aliases": [
+        "pinkstarfruit"
+      ],
       "objdata": {
         "ShootInterval": 1.2,
         "ShootIntervalAdditional": 0.15,
@@ -1079,7 +1434,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["shootingstarfruit"],
+      "aliases": [
+        "shootingstarfruit"
+      ],
       "objdata": {
         "ShootInterval": 0.9,
         "ShootIntervalAdditional": 0.1,
@@ -1100,7 +1457,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["lilypad"],
+      "aliases": [
+        "lilypad"
+      ],
       "objdata": {
         "CannotBeSheepenedByWizard": true,
         "Cooldown": 5,
@@ -1113,7 +1472,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["sunshroom"],
+      "aliases": [
+        "sunshroom"
+      ],
       "objdata": {
         "PlantfoodTime": 3,
         "SunValue": 25,
@@ -1134,7 +1495,11 @@
         "Toughness": 100,
         "Family": "Sun",
         "MintProductionFactor": 2,
-        "SunValueList": [25, 50, 75],
+        "SunValueList": [
+          25,
+          50,
+          75
+        ],
         "MintBoostedProps": {
           "ResistanceMult": 1,
           "SpeedMult": 5,
@@ -1144,7 +1509,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["twinsunflower"],
+      "aliases": [
+        "twinsunflower"
+      ],
       "objdata": {
         "PlantfoodTime": 3,
         "SunValue": 100,
@@ -1168,7 +1535,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["dragonbruit"],
+      "aliases": [
+        "dragonbruit"
+      ],
       "objdata": {
         "CabbageType": "dragonfruit",
         "CabbageTypePlantfood": "dragonfruit_pf",
@@ -1190,7 +1559,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["moonflower"],
+      "aliases": [
+        "moonflower"
+      ],
       "objdata": {
         "PlantfoodTime": 1,
         "SunValue": 25,
@@ -1204,7 +1575,12 @@
         "BeghouledCost": 1500,
         "Toughness": 300,
         "Family": "Shadow",
-        "SunValueList": [25, 50, 75, 100],
+        "SunValueList": [
+          25,
+          50,
+          75,
+          100
+        ],
         "MintBoostedProps": {
           "ResistanceMult": 1,
           "SpeedMult": 3,
@@ -1214,7 +1590,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["grimrose"],
+      "aliases": [
+        "grimrose"
+      ],
       "objdata": {
         "MaxKills": 1,
         "MaxKillsPowered": 3,
@@ -1239,7 +1617,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["nightshade"],
+      "aliases": [
+        "nightshade"
+      ],
       "objdata": {
         "LeafRespawnCooldown": 5,
         "ShootInterval": 1.85,
@@ -1264,7 +1644,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["snowpea"],
+      "aliases": [
+        "snowpea"
+      ],
       "objdata": {
         "PeaType": "pea_snow",
         "PeaTypePlantfood": "pea_snow",
@@ -1289,7 +1671,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["lightningreed"],
+      "aliases": [
+        "lightningreed"
+      ],
       "objdata": {
         "ImmuneToLightningCharge": true,
         "Damage": 10,
@@ -1317,7 +1701,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["anthurium"],
+      "aliases": [
+        "anthurium"
+      ],
       "objdata": {
         "ImmuneToLightningCharge": true,
         "ShootInterval": 2.15,
@@ -1345,7 +1731,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["kernelpult"],
+      "aliases": [
+        "kernelpult"
+      ],
       "objdata": {
         "CabbageType": "corn",
         "ButterType": "butter",
@@ -1369,7 +1757,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["snowdrop"],
+      "aliases": [
+        "snowdrop"
+      ],
       "objdata": {
         "CabbageType": "snowdrop",
         "ButterType": "snowdrop_freeze",
@@ -1395,7 +1785,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["meteorflower"],
+      "aliases": [
+        "meteorflower"
+      ],
       "objdata": {
         "LiquidType": "moltenpool",
         "MintLiquidType": "moltenpool_mint",
@@ -1430,7 +1822,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["springbean"],
+      "aliases": [
+        "springbean"
+      ],
       "objdata": {
         "KnockbackDistance": 3,
         "RestTime": 17,
@@ -1450,7 +1844,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["umbrellaleaf"],
+      "aliases": [
+        "umbrellaleaf"
+      ],
       "objdata": {
         "Cooldown": 7.5,
         "CooldownFrom": 0.5,
@@ -1467,7 +1863,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["melonpult"],
+      "aliases": [
+        "melonpult"
+      ],
       "objdata": {
         "CabbageType": "melon",
         "CabbageTypePlantfood": "melon_pf",
@@ -1488,7 +1886,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["cantaloupe"],
+      "aliases": [
+        "cantaloupe"
+      ],
       "objdata": {
         "CabbageType": "cantaloupe",
         "CabbageTypePlantfood": "cantaloupe_pf",
@@ -1510,7 +1910,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["wintermelon"],
+      "aliases": [
+        "wintermelon"
+      ],
       "objdata": {
         "CabbageType": "winter_melon",
         "CabbageTypePlantfood": "winter_melon_pf",
@@ -1533,7 +1935,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["firegourd"],
+      "aliases": [
+        "firegourd"
+      ],
       "objdata": {
         "Cooldown": 10,
         "CooldownFrom": 1,
@@ -1572,7 +1976,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["blover"],
+      "aliases": [
+        "blover"
+      ],
       "objdata": {
         "CannotBeSheepenedByWizard": true,
         "BlowDuration": 3,
@@ -1592,7 +1998,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["iceweed"],
+      "aliases": [
+        "iceweed"
+      ],
       "objdata": {
         "ImmuneToIceblock": true,
         "Damage": 15,
@@ -1622,7 +2030,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["spikeweed"],
+      "aliases": [
+        "spikeweed"
+      ],
       "objdata": {
         "Damage": 15,
         "ImmuneToBoomBox": true,
@@ -1647,7 +2057,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["spikerock"],
+      "aliases": [
+        "spikerock"
+      ],
       "objdata": {
         "ImmuneToBoomBox": true,
         "Damage": 30,
@@ -1673,7 +2085,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["chomper"],
+      "aliases": [
+        "chomper"
+      ],
       "objdata": {
         "MaxContainZombieCount": 2,
         "ChewTimePerZombie": 12,
@@ -1699,7 +2113,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["glaciershroom"],
+      "aliases": [
+        "glaciershroom"
+      ],
       "objdata": {
         "FreezeDuration": 7.5,
         "ChillDuration": 10,
@@ -1727,8 +2143,11 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["primalwallnut"],
+      "aliases": [
+        "primalwallnut"
+      ],
       "objdata": {
+        "CallsMirrorNutsOnDamaged": true,
         "ArmorToughness": 4000,
         "Cooldown": 25,
         "CooldownFrom": 0.5,
@@ -1745,7 +2164,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["buttercup"],
+      "aliases": [
+        "buttercup"
+      ],
       "objdata": {
         "LiquidType": "butter",
         "ButterType": "buttercup_butter",
@@ -1769,7 +2190,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["banana"],
+      "aliases": [
+        "banana"
+      ],
       "objdata": {
         "BananaType": "banana",
         "RestTime": 20,
@@ -1788,7 +2211,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["bamboozle"],
+      "aliases": [
+        "bamboozle"
+      ],
       "objdata": {
         "MaxProjectileCount": 5,
         "BambooshotType": "bamboozle",
@@ -1807,7 +2232,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["hollyknight"],
+      "aliases": [
+        "hollyknight"
+      ],
       "objdata": {
         "MaxProjectileCount": 3,
         "HollyProjectileType": "hollyleaf",
@@ -1829,7 +2256,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["missiletoe"],
+      "aliases": [
+        "missiletoe"
+      ],
       "objdata": {
         "BananaType": "missiletoe",
         "RestTime": 20,
@@ -1849,7 +2278,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["cherry_bomb"],
+      "aliases": [
+        "cherry_bomb"
+      ],
       "objdata": {
         "CannotBeSheepenedByWizard": true,
         "Damage": 1800,
@@ -1871,7 +2302,35 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["noctarine"],
+      "aliases": [
+        "loquat"
+      ],
+      "objdata": {
+        "CannotBeSheepenedByWizard": true,
+        "Damage": 550,
+        "Cooldown": 20,
+        "CooldownFrom": 1,
+        "SunCost": 100,
+        "BeghouledCost": 1000,
+        "Toughness": 300,
+        "Family": "Slow",
+        "ImmuneToBoomBox": true,
+        "ImmuneToIceblock": true,
+        "TornadoDuration": 3.5,
+        "ZombieDraggingFactor": 4,
+        "MintDurationFactor": 2,
+        "MintBoostedProps": {
+          "ResistanceMult": 1,
+          "SpeedMult": 1,
+          "Plantfood": false
+        }
+      }
+    },
+    {
+      "objclass": "PlantProperties",
+      "aliases": [
+        "noctarine"
+      ],
       "objdata": {
         "CannotBeSheepenedByWizard": true,
         "Cooldown": 25,
@@ -1898,7 +2357,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["reinforcemint"],
+      "aliases": [
+        "reinforcemint"
+      ],
       "objdata": {
         "CannotBeSheepenedByWizard": true,
         "Cooldown": 85,
@@ -1920,7 +2381,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["enlightenmint"],
+      "aliases": [
+        "enlightenmint"
+      ],
       "objdata": {
         "CannotBeSheepenedByWizard": true,
         "Cooldown": 85,
@@ -1942,7 +2405,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["wintermint"],
+      "aliases": [
+        "wintermint"
+      ],
       "objdata": {
         "CannotBeSheepenedByWizard": true,
         "Cooldown": 85,
@@ -1964,7 +2429,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["peppermint"],
+      "aliases": [
+        "peppermint"
+      ],
       "objdata": {
         "CannotBeSheepenedByWizard": true,
         "Cooldown": 85,
@@ -1986,7 +2453,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["spearmint"],
+      "aliases": [
+        "spearmint"
+      ],
       "objdata": {
         "CannotBeSheepenedByWizard": true,
         "Cooldown": 85,
@@ -2008,7 +2477,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["appeasemint"],
+      "aliases": [
+        "appeasemint"
+      ],
       "objdata": {
         "CannotBeSheepenedByWizard": true,
         "Cooldown": 85,
@@ -2032,7 +2503,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["armamint"],
+      "aliases": [
+        "armamint"
+      ],
       "objdata": {
         "CannotBeSheepenedByWizard": true,
         "Cooldown": 85,
@@ -2056,7 +2529,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["filamint"],
+      "aliases": [
+        "filamint"
+      ],
       "objdata": {
         "CannotBeSheepenedByWizard": true,
         "Cooldown": 85,
@@ -2081,7 +2556,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["ailmint"],
+      "aliases": [
+        "ailmint"
+      ],
       "objdata": {
         "CannotBeSheepenedByWizard": true,
         "Cooldown": 85,
@@ -2103,7 +2580,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["bombardmint"],
+      "aliases": [
+        "bombardmint"
+      ],
       "objdata": {
         "CannotBeSheepenedByWizard": true,
         "Cooldown": 85,
@@ -2127,7 +2606,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["containmint"],
+      "aliases": [
+        "containmint"
+      ],
       "objdata": {
         "CannotBeSheepenedByWizard": true,
         "Cooldown": 85,
@@ -2149,7 +2630,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["enforcemint"],
+      "aliases": [
+        "enforcemint"
+      ],
       "objdata": {
         "CannotBeSheepenedByWizard": true,
         "Cooldown": 85,
@@ -2174,7 +2657,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["concealmint"],
+      "aliases": [
+        "concealmint"
+      ],
       "objdata": {
         "CannotBeSheepenedByWizard": true,
         "Cooldown": 85,
@@ -2197,7 +2682,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["enchantmint"],
+      "aliases": [
+        "enchantmint"
+      ],
       "objdata": {
         "CannotBeSheepenedByWizard": true,
         "Cooldown": 85,
@@ -2219,7 +2706,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["goldbloom"],
+      "aliases": [
+        "goldbloom"
+      ],
       "objdata": {
         "CannotBeSheepenedByWizard": true,
         "Cooldown": 45,
@@ -2243,7 +2732,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["icebloom"],
+      "aliases": [
+        "icebloom"
+      ],
       "objdata": {
         "CannotBeSheepenedByWizard": true,
         "Cooldown": 30,
@@ -2271,7 +2762,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["doomshroom"],
+      "aliases": [
+        "doomshroom"
+      ],
       "objdata": {
         "ImmuneToBoomBox": true,
         "CannotBeSheepenedByWizard": true,
@@ -2294,7 +2787,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["cranjelly"],
+      "aliases": [
+        "cranjelly"
+      ],
       "objdata": {
         "CannotBeSheepenedByWizard": true,
         "DPS": 2250,
@@ -2316,7 +2811,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["dragonbabybruit"],
+      "aliases": [
+        "dragonbabybruit"
+      ],
       "objdata": {
         "CabbageType": "dragonfruit",
         "CabbageTypePlantfood": "dragonfruit_pf",
@@ -2338,7 +2835,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["torchwood"],
+      "aliases": [
+        "torchwood"
+      ],
       "objdata": {
         "Damage": 8,
         "DamageScale": 2,
@@ -2373,7 +2872,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["perfumeshroom"],
+      "aliases": [
+        "perfumeshroom"
+      ],
       "objdata": {
         "ImmuneToBoomBox": true,
         "CannotBeSheepenedByWizard": true,
@@ -2389,7 +2890,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["jalapeno"],
+      "aliases": [
+        "jalapeno"
+      ],
       "objdata": {
         "ImmuneToBoomBox": true,
         "CannotBeSheepenedByWizard": true,
@@ -2412,7 +2915,35 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["puffshroom"],
+      "aliases": [
+        "chillypepper"
+      ],
+      "objdata": {
+        "ImmuneToBoomBox": true,
+        "CannotBeSheepenedByWizard": true,
+        "Damage": 1800,
+        "ChillDuration": 10,
+        "FreezeDuration": 10,
+        "Cooldown": 40,
+        "CooldownFrom": 1,
+        "SunCost": 200,
+        "BeghouledCost": 1000,
+        "Toughness": 300,
+        "Family": "Cold",
+        "ImmuneToIceblock": true,
+        "MintDamageFactor": 3,
+        "MintBoostedProps": {
+          "ResistanceMult": 1,
+          "SpeedMult": 1,
+          "Plantfood": false
+        }
+      }
+    },
+    {
+      "objclass": "PlantProperties",
+      "aliases": [
+        "puffshroom"
+      ],
       "objdata": {
         "PeaType": "puffshroom_spore",
         "PeaTypePlantfood": "puffshroom_spore",
@@ -2436,7 +2967,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["gloomvine"],
+      "aliases": [
+        "gloomvine"
+      ],
       "objdata": {
         "Damage": 15,
         "AttackInterval": 1.9,
@@ -2458,7 +2991,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["vamporcini"],
+      "aliases": [
+        "vamporcini"
+      ],
       "objdata": {
         "MaxToughness": 6000,
         "DPS": 40,
@@ -2481,11 +3016,12 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["primalpotatomine"],
+      "aliases": [
+        "primalpotatomine"
+      ],
       "objdata": {
         "ChargeTime": 8.5,
         "Damage": 2400,
-        "StunDuration": 3.5,
         "PlantfoodChildrenCount": 2,
         "Cooldown": 30,
         "CooldownFrom": 0.25,
@@ -2498,12 +3034,15 @@
           "ResistanceMult": 1,
           "SpeedMult": 3,
           "Plantfood": false
-        }
+        },
+        "StunDuration": 3.5
       }
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["cactus"],
+      "aliases": [
+        "cactus"
+      ],
       "objdata": {
         "PeaType": "cactus",
         "PeaTypePlantfood": "cactus_pf",
@@ -2530,7 +3069,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["shrinkingviolet"],
+      "aliases": [
+        "shrinkingviolet"
+      ],
       "objdata": {
         "ShrinkTime": 1.5,
         "DamageMultiplier": 1.5,
@@ -2551,7 +3092,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["powerlily"],
+      "aliases": [
+        "powerlily"
+      ],
       "objdata": {
         "CannotBeSheepenedByWizard": true,
         "ProduceCount": 1,
@@ -2565,11 +3108,14 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["coconutcannon"],
+      "aliases": [
+        "coconutcannon"
+      ],
       "objdata": {
         "PeaType": "coconut",
         "PeaTypePlantfood": "coconut_pf",
         "RestTime": 15,
+        "AlwaysShoots": false,
         "Cooldown": 5,
         "CooldownFrom": 1,
         "SunCost": 400,
@@ -2586,7 +3132,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["peapod"],
+      "aliases": [
+        "peapod"
+      ],
       "objdata": {
         "PeaType": "pea",
         "PeaTypePlantfood": "pea_mega",
@@ -2608,7 +3156,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["snapdragon"],
+      "aliases": [
+        "snapdragon"
+      ],
       "objdata": {
         "AttackInterval": 1.85,
         "AttackIntervalAdditional": 0.15,
@@ -2631,7 +3181,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["coldsnapdragon"],
+      "aliases": [
+        "coldsnapdragon"
+      ],
       "objdata": {
         "AttackInterval": 1.85,
         "AttackIntervalAdditional": 0.15,
@@ -2658,7 +3210,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["gatling"],
+      "aliases": [
+        "gatling"
+      ],
       "objdata": {
         "ShootInterval": 1.35,
         "ShootIntervalAdditional": 0.15,
@@ -2671,7 +3225,11 @@
         "BeghouledCost": 4000,
         "Toughness": 300,
         "Family": "Peashooter",
-        "PeaTypesPlantfood": ["pea", "pea_flame_yellow", "pea_flame_blue"],
+        "PeaTypesPlantfood": [
+          "pea",
+          "pea_flame_yellow",
+          "pea_flame_blue"
+        ],
         "MintBoostedProps": {
           "ResistanceMult": 1,
           "SpeedMult": 2,
@@ -2681,7 +3239,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["splitpea"],
+      "aliases": [
+        "splitpea"
+      ],
       "objdata": {
         "ShootInterval": 1.35,
         "ShootIntervalAdditional": 0.15,
@@ -2702,7 +3262,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["chilibean"],
+      "aliases": [
+        "chilibean"
+      ],
       "objdata": {
         "CannotBeHealedByAloe": true,
         "PlantfoodChildrenCount": 3,
@@ -2724,8 +3286,11 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["tallnut"],
+      "aliases": [
+        "tallnut"
+      ],
       "objdata": {
+        "CallsMirrorNutsOnDamaged": true,
         "ArmorToughness": 6000,
         "Cooldown": 20,
         "CooldownFrom": 1,
@@ -2742,7 +3307,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["hurrikale"],
+      "aliases": [
+        "hurrikale"
+      ],
       "objdata": {
         "CannotBeSheepenedByWizard": true,
         "PushDuration": 2.5,
@@ -2763,7 +3330,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["stallia"],
+      "aliases": [
+        "stallia"
+      ],
       "objdata": {
         "PerfumeDuration": 12,
         "PerfumeDurationPlantfood": 12,
@@ -2783,7 +3352,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["electricpeashooter"],
+      "aliases": [
+        "electricpeashooter"
+      ],
       "objdata": {
         "PeaType": "electricpea",
         "PeaTypePlantfood": "electricpea_pf",
@@ -2808,7 +3379,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["squash"],
+      "aliases": [
+        "squash"
+      ],
       "objdata": {
         "PlantfoodSmashTime": 2,
         "SmashTime": 1,
@@ -2830,7 +3403,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["gloomshroom"],
+      "aliases": [
+        "gloomshroom"
+      ],
       "objdata": {
         "DPS": 75,
         "ShootInterval": 1.575,
@@ -2853,7 +3428,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["magnifyinggrass"],
+      "aliases": [
+        "magnifyinggrass"
+      ],
       "objdata": {
         "ShootSunCost": 75,
         "PeaType": "magnifying_grass",
@@ -2886,7 +3463,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["celerystalker"],
+      "aliases": [
+        "celerystalker"
+      ],
       "objdata": {
         "PlantfoodChildrenCount": 3,
         "RetractionDelay": 3,
@@ -2907,7 +3486,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["sapfling"],
+      "aliases": [
+        "sapfling"
+      ],
       "objdata": {
         "CabbageType": "sapfling",
         "CabbageTypePlantfood": "sapfling_pf",
@@ -2929,7 +3510,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["parsnip"],
+      "aliases": [
+        "parsnip"
+      ],
       "objdata": {
         "AttackInterval": 1,
         "DamagePerSnip": 70,
@@ -2950,8 +3533,11 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["explodeonut"],
+      "aliases": [
+        "explodeonut"
+      ],
       "objdata": {
+        "CallsMirrorNutsOnDamaged": true,
         "CannotBeHealedByAloe": true,
         "ArmorToughness": 4000,
         "Damage": 800,
@@ -2972,7 +3558,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["grapeshot"],
+      "aliases": [
+        "grapeshot"
+      ],
       "objdata": {
         "ImmuneToBoomBox": true,
         "CannotBeSheepenedByWizard": true,
@@ -2995,7 +3583,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["plantern"],
+      "aliases": [
+        "plantern"
+      ],
       "objdata": {
         "Cooldown": 15,
         "CooldownFrom": 1,
@@ -3024,7 +3614,29 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["peach"],
+      "aliases": [
+        "bulbkekengi"
+      ],
+      "objdata": {
+        "Cooldown": 20,
+        "CooldownFrom": 1,
+        "SunCost": 75,
+        "BeghouledCost": 500,
+        "Toughness": 300,
+        "Family": "Nope",
+        "PlantfoodDuration": 15,
+        "MintBoostedProps": {
+          "ResistanceMult": 1,
+          "SpeedMult": 1,
+          "Plantfood": true
+        }
+      }
+    },
+    {
+      "objclass": "PlantProperties",
+      "aliases": [
+        "peach"
+      ],
       "objdata": {
         "PlantfoodDuration": 10,
         "HealthPerHeal": 235,
@@ -3045,7 +3657,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["jackolantern"],
+      "aliases": [
+        "jackolantern"
+      ],
       "objdata": {
         "DPS": 150,
         "DPSPlantfood": 300,
@@ -3075,7 +3689,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["pyrevine"],
+      "aliases": [
+        "pyrevine"
+      ],
       "objdata": {
         "DPS": 20,
         "DPSPlantfood": 600,
@@ -3104,7 +3720,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["dandelion"],
+      "aliases": [
+        "dandelion"
+      ],
       "objdata": {
         "PeaType": "dandelion",
         "PeaTypeBlew": "dandelion_blew",
@@ -3128,7 +3746,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["chardguard"],
+      "aliases": [
+        "chardguard"
+      ],
       "objdata": {
         "MaxBounceTime": 3,
         "BounceDistance": 3,
@@ -3147,7 +3767,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["hypnoshroom"],
+      "aliases": [
+        "hypnoshroom"
+      ],
       "objdata": {
         "CannotBeHealedByAloe": true,
         "HypnoedZombieDamageScale": 0.95,
@@ -3168,7 +3790,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["electriccurrant"],
+      "aliases": [
+        "electriccurrant"
+      ],
       "objdata": {
         "ImmuneToBoomBox": true,
         "Damage": 20,
@@ -3193,17 +3817,19 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["escaperoot"],
+      "aliases": [
+        "escaperoot"
+      ],
       "objdata": {
         "GrapeType": "grapeshot",
-        "ChargeTime": 10,
-        "Damage": 1800,
-        "DamagePrimal": 2700,
-        "Cooldown": 20,
+        "ChargeTime": 15,
+        "Damage": 1500,
+        "DamagePrimal": 2400,
+        "Cooldown": 15,
         "CooldownFrom": 0.75,
         "SunCost": 75,
         "BeghouledCost": 1000,
-        "Toughness": 300,
+        "Toughness": 400,
         "Family": "Explosive",
         "MintDamageFactor": 3,
         "MintBoostedProps": {
@@ -3215,7 +3841,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["imitater"],
+      "aliases": [
+        "imitater"
+      ],
       "objdata": {
         "CannotBeSheepenedByWizard": true,
         "Cooldown": 20,
@@ -3229,7 +3857,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["shadowshroom"],
+      "aliases": [
+        "shadowshroom"
+      ],
       "objdata": {
         "CannotBeHealedByAloe": true,
         "PoisonDuration": 30,
@@ -3250,7 +3880,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["magnetshroom"],
+      "aliases": [
+        "magnetshroom"
+      ],
       "objdata": {
         "RestTime": 10,
         "PlantfoodAbsorbDuration": 1.5,
@@ -3270,8 +3902,11 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["turnip"],
+      "aliases": [
+        "turnip"
+      ],
       "objdata": {
+        "CallsMirrorNutsOnDamaged": true,
         "CannotBeGrabbedByParrot": true,
         "CannotBePushedByFootballMech": true,
         "ImmuneToSpeakerWave": true,
@@ -3290,7 +3925,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["empea"],
+      "aliases": [
+        "empea"
+      ],
       "objdata": {
         "CannotBeSheepenedByWizard": true,
         "StunDuration": 10,
@@ -3311,7 +3948,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["citron"],
+      "aliases": [
+        "citron"
+      ],
       "objdata": {
         "PeaType": "citron",
         "PeaTypePlantfood": "citron_pf",
@@ -3333,7 +3972,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["laser_bean"],
+      "aliases": [
+        "laser_bean"
+      ],
       "objdata": {
         "Damage": 50,
         "ShootInterval": 2.7,
@@ -3355,7 +3996,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["solartomato"],
+      "aliases": [
+        "solartomato"
+      ],
       "objdata": {
         "CannotBeSheepenedByWizard": true,
         "StunDuration": 5,
@@ -3377,7 +4020,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["powerplant_alpha"],
+      "aliases": [
+        "powerplant_alpha"
+      ],
       "objdata": {
         "TileType": "powertile_alpha",
         "CannotBeSheepenedByWizard": true,
@@ -3388,12 +4033,22 @@
         "Toughness": 3000,
         "Family": "Nope",
         "ImmuneToIceblock": true,
-        "SunCostList": [0, 250, 500, 1000, 2000, 4000, 8000]
+        "SunCostList": [
+          0,
+          250,
+          500,
+          1000,
+          2000,
+          4000,
+          8000
+        ]
       }
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["powerplant_beta"],
+      "aliases": [
+        "powerplant_beta"
+      ],
       "objdata": {
         "TileType": "powertile_beta",
         "CannotBeSheepenedByWizard": true,
@@ -3404,12 +4059,22 @@
         "Toughness": 3000,
         "Family": "Nope",
         "ImmuneToIceblock": true,
-        "SunCostList": [0, 250, 500, 1000, 2000, 4000, 8000]
+        "SunCostList": [
+          0,
+          250,
+          500,
+          1000,
+          2000,
+          4000,
+          8000
+        ]
       }
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["powerplant_gamma"],
+      "aliases": [
+        "powerplant_gamma"
+      ],
       "objdata": {
         "TileType": "powertile_gamma",
         "CannotBeSheepenedByWizard": true,
@@ -3420,12 +4085,22 @@
         "Toughness": 3000,
         "Family": "Nope",
         "ImmuneToIceblock": true,
-        "SunCostList": [0, 250, 500, 1000, 2000, 4000, 8000]
+        "SunCostList": [
+          0,
+          250,
+          500,
+          1000,
+          2000,
+          4000,
+          8000
+        ]
       }
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["powerplant_delta"],
+      "aliases": [
+        "powerplant_delta"
+      ],
       "objdata": {
         "TileType": "powertile_delta",
         "CannotBeSheepenedByWizard": true,
@@ -3436,12 +4111,22 @@
         "Toughness": 3000,
         "Family": "Nope",
         "ImmuneToIceblock": true,
-        "SunCostList": [0, 250, 500, 1000, 2000, 4000, 8000]
+        "SunCostList": [
+          0,
+          250,
+          500,
+          1000,
+          2000,
+          4000,
+          8000
+        ]
       }
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["powerplant_epsilon"],
+      "aliases": [
+        "powerplant_epsilon"
+      ],
       "objdata": {
         "TileType": "powertile_epsilon",
         "CannotBeSheepenedByWizard": true,
@@ -3452,13 +4137,24 @@
         "Toughness": 3000,
         "Family": "Nope",
         "ImmuneToIceblock": true,
-        "SunCostList": [0, 250, 500, 1000, 2000, 4000, 8000]
+        "SunCostList": [
+          0,
+          250,
+          500,
+          1000,
+          2000,
+          4000,
+          8000
+        ]
       }
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["holonut"],
+      "aliases": [
+        "holonut"
+      ],
       "objdata": {
+        "CallsMirrorNutsOnDamaged": true,
         "DelayBeforeRegenFromDamage": 15,
         "DelayBeforeRecoverFromDeath": 15,
         "Cooldown": 15,
@@ -3477,7 +4173,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["powerplant"],
+      "aliases": [
+        "powerplant"
+      ],
       "objdata": {
         "TileType": "powertile_epsilon",
         "CannotBeSheepenedByWizard": true,
@@ -3488,12 +4186,22 @@
         "Toughness": 3000,
         "Family": "Nope",
         "ImmuneToIceblock": true,
-        "SunCostList": [0, 250, 500, 1000, 2000, 4000, 8000]
+        "SunCostList": [
+          0,
+          250,
+          500,
+          1000,
+          2000,
+          4000,
+          8000
+        ]
       }
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["marigold"],
+      "aliases": [
+        "marigold"
+      ],
       "objdata": {
         "PlantfoodTime": 1,
         "ProduceInterval": 23.5,
@@ -3516,7 +4224,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["marigold_red"],
+      "aliases": [
+        "marigold_red"
+      ],
       "objdata": {
         "PlantfoodTime": 3,
         "ProduceInterval": 23.5,
@@ -3546,7 +4256,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["marigold_orange"],
+      "aliases": [
+        "marigold_orange"
+      ],
       "objdata": {
         "PlantfoodTime": 3,
         "ProduceInterval": 23.5,
@@ -3576,7 +4288,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["marigold_yellow"],
+      "aliases": [
+        "marigold_yellow"
+      ],
       "objdata": {
         "PlantfoodTime": 3,
         "ProduceInterval": 23.5,
@@ -3600,7 +4314,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["marigold_green"],
+      "aliases": [
+        "marigold_green"
+      ],
       "objdata": {
         "PeaType": "pea",
         "PlantfoodTime": 3,
@@ -3624,7 +4340,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["marigold_blue"],
+      "aliases": [
+        "marigold_blue"
+      ],
       "objdata": {
         "PlantfoodTime": 3,
         "ProduceInterval": 23.5,
@@ -3649,7 +4367,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["marigold_pink"],
+      "aliases": [
+        "marigold_pink"
+      ],
       "objdata": {
         "PlantfoodTime": 3,
         "ProduceInterval": 23.5,
@@ -3682,7 +4402,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["marigold_purple"],
+      "aliases": [
+        "marigold_purple"
+      ],
       "objdata": {
         "PlantfoodTime": 3,
         "ProduceInterval": 23.5,
@@ -3707,12 +4429,16 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["applemortar"],
+      "aliases": [
+        "applemortar"
+      ],
       "objdata": {
         "CabbageType": "apple",
         "CabbageTypePlantfood": "apple_pf",
         "ShootInterval": 2.95,
         "ShootIntervalAdditional": 0.05,
+        "StunDuration": 0.75,
+        "StunDurationPF": 1,
         "Cooldown": 15,
         "CooldownFrom": 1.25,
         "SunCost": 425,
@@ -3728,7 +4454,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["redstinger"],
+      "aliases": [
+        "redstinger"
+      ],
       "objdata": {
         "ShootInterval": 2,
         "ShootIntervalAdditional": 0,
@@ -3753,7 +4481,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["skyshooter"],
+      "aliases": [
+        "skyshooter"
+      ],
       "objdata": {
         "PeaType": "pea_sky",
         "PeaTypePlantfood": "pea_sky",
@@ -3775,7 +4505,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["sunbean"],
+      "aliases": [
+        "sunbean"
+      ],
       "objdata": {
         "CannotBeHealedByAloe": true,
         "SunPerHitpoint": 0.2,
@@ -3795,8 +4527,11 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["peanut"],
+      "aliases": [
+        "peanut"
+      ],
       "objdata": {
+        "CallsMirrorNutsOnDamaged": true,
         "PeaType": "peanut",
         "ShootInterval": 1.35,
         "ShootIntervalAdditional": 0.15,
@@ -3819,7 +4554,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["zombiepotion_speed"],
+      "aliases": [
+        "zombiepotion_speed"
+      ],
       "objdata": {
         "CannotBePushedByFootballMech": true,
         "CannotBeSheepenedByWizard": true,
@@ -3836,7 +4573,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["zombiepotion_toughness"],
+      "aliases": [
+        "zombiepotion_toughness"
+      ],
       "objdata": {
         "CannotBePushedByFootballMech": true,
         "CannotBeSheepenedByWizard": true,
@@ -3853,7 +4592,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["zombiepotion_invisibility"],
+      "aliases": [
+        "zombiepotion_invisibility"
+      ],
       "objdata": {
         "CannotBePushedByFootballMech": true,
         "CannotBeSheepenedByWizard": true,
@@ -3870,7 +4611,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["tanglekelp"],
+      "aliases": [
+        "tanglekelp"
+      ],
       "objdata": {
         "CannotBeDetectedByCatapult": true,
         "Cooldown": 7.5,
@@ -3894,7 +4637,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["bowlingbulb"],
+      "aliases": [
+        "bowlingbulb"
+      ],
       "objdata": {
         "Cooldown": 5,
         "CooldownFrom": 1,
@@ -3919,7 +4664,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["tool_projectile_bowlingbulb1"],
+      "aliases": [
+        "tool_projectile_bowlingbulb1"
+      ],
       "objdata": {
         "Cooldown": 0.01,
         "CooldownFrom": 1,
@@ -3934,7 +4681,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["tool_projectile_bowlingbulb2"],
+      "aliases": [
+        "tool_projectile_bowlingbulb2"
+      ],
       "objdata": {
         "Cooldown": 0.01,
         "CooldownFrom": 1,
@@ -3949,7 +4698,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["tool_projectile_bowlingbulb3"],
+      "aliases": [
+        "tool_projectile_bowlingbulb3"
+      ],
       "objdata": {
         "Cooldown": 0.01,
         "CooldownFrom": 1,
@@ -3964,7 +4715,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["tool_projectile_bowlingbulb_explode"],
+      "aliases": [
+        "tool_projectile_bowlingbulb_explode"
+      ],
       "objdata": {
         "Cooldown": 0.01,
         "CooldownFrom": 1,
@@ -3979,7 +4732,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["guacodile"],
+      "aliases": [
+        "guacodile"
+      ],
       "objdata": {
         "PeaType": "guacodile",
         "PeaTypeChild": "guacodile_child",
@@ -4003,7 +4758,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["tool_projectile_bowling_wallnut"],
+      "aliases": [
+        "tool_projectile_bowling_wallnut"
+      ],
       "objdata": {
         "Cooldown": 20,
         "CooldownFrom": 1,
@@ -4019,7 +4776,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["tool_projectile_bowling_explodeonut"],
+      "aliases": [
+        "tool_projectile_bowling_explodeonut"
+      ],
       "objdata": {
         "Cooldown": 30,
         "CooldownFrom": 1,
@@ -4035,7 +4794,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["tool_projectile_bowling_holonut"],
+      "aliases": [
+        "tool_projectile_bowling_holonut"
+      ],
       "objdata": {
         "Cooldown": 30,
         "CooldownFrom": 1,
@@ -4051,7 +4812,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["tool_projectile_bowling_primalwallnut"],
+      "aliases": [
+        "tool_projectile_bowling_primalwallnut"
+      ],
       "objdata": {
         "Cooldown": 20,
         "CooldownFrom": 1,
@@ -4067,7 +4830,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["tool_projectile_bowlingbulb_iceburg"],
+      "aliases": [
+        "tool_projectile_bowlingbulb_iceburg"
+      ],
       "objdata": {
         "Cooldown": 0.01,
         "CooldownFrom": 1,
@@ -4082,7 +4847,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["tool_projectile_bowling_tallnut"],
+      "aliases": [
+        "tool_projectile_bowling_tallnut"
+      ],
       "objdata": {
         "Cooldown": 20,
         "CooldownFrom": 1,
@@ -4098,7 +4865,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["ghostpepper"],
+      "aliases": [
+        "ghostpepper"
+      ],
       "objdata": {
         "Cooldown": 25,
         "CooldownFrom": 0.6667,
@@ -4123,8 +4892,11 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["sweetpotato"],
+      "aliases": [
+        "sweetpotato"
+      ],
       "objdata": {
+        "CallsMirrorNutsOnDamaged": true,
         "Cooldown": 20,
         "CooldownFrom": 0.75,
         "SunCost": 150,
@@ -4146,7 +4918,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["hotdate"],
+      "aliases": [
+        "hotdate"
+      ],
       "objdata": {
         "FlameDamage": 200,
         "FlameDuration": 5,
@@ -4182,7 +4956,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["pepperpult"],
+      "aliases": [
+        "pepperpult"
+      ],
       "objdata": {
         "CabbageType": "pepper",
         "CabbageTypePlantfood": "pepper_pf",
@@ -4209,7 +4985,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["hotpotato"],
+      "aliases": [
+        "hotpotato"
+      ],
       "objdata": {
         "Cooldown": 5,
         "CooldownFrom": 1,
@@ -4228,7 +5006,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["stunion"],
+      "aliases": [
+        "stunion"
+      ],
       "objdata": {
         "Cooldown": 20,
         "CooldownFrom": 0.75,
@@ -4251,7 +5031,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["goldleaf"],
+      "aliases": [
+        "goldleaf"
+      ],
       "objdata": {
         "Cooldown": 30,
         "CooldownFrom": 0.5,
@@ -4265,7 +5047,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["akee"],
+      "aliases": [
+        "akee"
+      ],
       "objdata": {
         "CabbageType": "akee",
         "CabbageTypePlantfood": "akee_pf",
@@ -4286,8 +5070,11 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["endurian"],
+      "aliases": [
+        "endurian"
+      ],
       "objdata": {
+        "CallsMirrorNutsOnDamaged": true,
         "ArmorToughness": 7000,
         "Cooldown": 15,
         "CooldownFrom": 1,
@@ -4307,7 +5094,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["toadstool"],
+      "aliases": [
+        "toadstool"
+      ],
       "objdata": {
         "Cooldown": 20,
         "CooldownFrom": 1,
@@ -4336,7 +5125,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["lavaguava"],
+      "aliases": [
+        "lavaguava"
+      ],
       "objdata": {
         "Cooldown": 20,
         "CooldownFrom": 0.667,
@@ -4370,7 +5161,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["phatbeet"],
+      "aliases": [
+        "phatbeet"
+      ],
       "objdata": {
         "ImmuneToBoomBox": true,
         "ImmuneToSpeakerHit": true,
@@ -4397,7 +5190,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["strawburst"],
+      "aliases": [
+        "strawburst"
+      ],
       "objdata": {
         "CabbageType0": "strawburst0",
         "CabbageType1": "strawburst1",
@@ -4425,7 +5220,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["thymewarp"],
+      "aliases": [
+        "thymewarp"
+      ],
       "objdata": {
         "Cooldown": 75,
         "CooldownFrom": 1,
@@ -4438,7 +5235,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["phatbeet_rhythm"],
+      "aliases": [
+        "phatbeet_rhythm"
+      ],
       "objdata": {
         "Cooldown": 5,
         "CooldownFrom": 1,
@@ -4456,7 +5255,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["seashroom"],
+      "aliases": [
+        "seashroom"
+      ],
       "objdata": {
         "PeaType": "seashroom_spore",
         "PeaTypePlantfood": "seashroom_spore",
@@ -4481,7 +5282,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["garlic"],
+      "aliases": [
+        "garlic"
+      ],
       "objdata": {
         "Cooldown": 10,
         "CooldownFrom": 1,
@@ -4505,7 +5308,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["caulipower"],
+      "aliases": [
+        "caulipower"
+      ],
       "objdata": {
         "Cooldown": 45,
         "CooldownFrom": 0.3333,
@@ -4540,11 +5345,13 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["electricblueberry"],
+      "aliases": [
+        "electricblueberry"
+      ],
       "objdata": {
         "Cooldown": 45,
         "CooldownFrom": 0.3333,
-        "SunCost": 150,
+        "SunCost": 175,
         "BeghouledCost": 4500,
         "Toughness": 300,
         "ImmuneToLightningCharge": true,
@@ -4572,7 +5379,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["sporeshroom"],
+      "aliases": [
+        "sporeshroom"
+      ],
       "objdata": {
         "CabbageType": "sporeshroom_spore",
         "CabbageTypePlantfood": "sporeshroom_spore_pf",
@@ -4593,7 +5402,9 @@
     },
     {
       "objclass": "PlantProperties",
-      "aliases": ["intensivecarrot"],
+      "aliases": [
+        "intensivecarrot"
+      ],
       "objdata": {
         "Cooldown": 10,
         "CooldownFrom": 0.75,
